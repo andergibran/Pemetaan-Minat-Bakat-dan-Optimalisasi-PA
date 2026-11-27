@@ -1,0 +1,9 @@
+TOPIK 3 — DATA SINTETIS v2
+Seed 42. Enam CSV UTF-8 BOM, delimiter koma, kosong = NULL.
+200 aktif, 320 alumni, 21 dosen alias. Tidak ada identitas atau nilai pribadi asli.
+MK ganjil berdasarkan jadwal 2026/2027; semester 2 dari nama/SKS KHS (kode SIM sementara); semester 4 sepenuhnya asumsi, bukan kurikulum resmi. Pemetaan rumpun dan jenis MK adalah rancangan. MK peminatan hanya yang eksplisit pada jadwal.
+Konversi A>=80 B>=70 C>=60 D>=50 lainnya E adalah asumsi. Nilai semester 1–4 dibangkitkan dengan variasi kemampuan dan korelasi lemah-menengah terhadap peminatan; evaluasi hanya simulasi. IPK akhir alumni dari tracer (38->3.8, 353->3.53); tidak harus sama dengan IPK semester 1–4. Lama studi dan angkatan alumni simulasi. Tahun lulus dari tracer; tanggal ujian TA simulasi, bukan tanggal lulus. Abstrak dan kata kunci belum dibuat.
+Kapasitas PA 10–12 asumsi; status risiko simulasi, bukan prediksi Topik 2. Beban awal sengaja tidak merata dan dapat melampaui kapasitas. Jalur masuk alumni kosong karena tidak tersedia. Riwayat pengajaran dan survei minat belum termasuk. Gunakan hanya untuk pengembangan; jangan gabungkan dengan identitas nyata.
+Relasi: mahasiswa.id_mahasiswa -> nilai, alumni, TA; dosen.id_dosen -> PA dan pembimbing; mata_kuliah.kode_mk -> nilai.
+
+V2: raw berisi 5 CSV standar dan 3 sumber TA tiruan; processed berisi 6 CSV referensi, bukan hasil eksekusi ETL. Arsip 2026 adalah simulasi waktu input, bukan angkatan masuk. NIM mentah adalah ID sintetis; HP kosong. Status aktif pada daftar TA adalah status administratif historis simulasi, bukan status master. Kata kunci dan abstrak belum tersedia. Tanggal ujian di luar 2024–2026 hanya ada pada arsip/daftar jika sesuai; arsip tidak memuat tanggal ujian sehingga hasil ETL tidak selalu dapat merekonstruksi seluruh processed.
