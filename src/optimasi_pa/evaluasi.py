@@ -66,3 +66,34 @@ def tabel_perbandingan(sebelum, sesudah):
     """DataFrame metrik: satu baris per metrik, kolom sebelum dan sesudah."""
     return pd.DataFrame({"sebelum": pd.Series(sebelum),
                          "sesudah": pd.Series(sesudah)})
+
+def tabel_rekomendasi(mhs, dsn, penugasan_awal, penugasan_opt, M, info=None):
+    """Satu baris per mahasiswa: PA awal, PA rekomendasi, dan kecocokannya.
+    `info` = dict kolom konstan (mis. bobot, status solver, sumber data)."""
+    p0 = np.asarray(penugasan_awal)
+    p1 = np.asarray(penugasan_opt)
+    baris = np.arange(len(mhs))
+    punya = mhs["peminatan"].notna().to_numpy()
+    id_d = dsn["id_dosen"].to_numpy()
+    kel_d = dsn["kelompok_keahlian"].to_numpy()
+
+    def cocok(p):
+        # 1/0 jika punya peminatan; kosong jika belum memilih
+        return pd.Series((M[baris, p] > 0).astype(int), dtype="Int64").where(punya)
+
+    df = pd.DataFrame({
+        "id_mahasiswa": mhs["id_mahasiswa"].to_numpy(),
+        "angkatan": mhs["angkatan"].to_numpy(),
+        "peminatan": mhs["peminatan"].to_numpy(),
+        "status_risiko": mhs["status_risiko"].to_numpy(),
+        "id_dosen_pa_awal": id_d[p0],
+        "kelompok_dosen_awal": kel_d[p0],
+        "id_dosen_pa_rekomendasi": id_d[p1],
+        "kelompok_dosen_rekomendasi": kel_d[p1],
+        "cocok_awal": cocok(p0),
+        "cocok_rekomendasi": cocok(p1),
+        "berganti_pa": (p0 != p1).astype(int),
+    })
+    for k, v in (info or {}).items():
+        df[k] = v
+    return df
