@@ -9,7 +9,7 @@ import pandas as pd
 
 # Root proyek = dua tingkat di atas file ini (src/optimasi_pa/data.py).
 # Dengan cara ini path tetap benar di laptop mana pun, dari folder mana pun.
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DB_DEFAULT = ROOT / "db" / "akademik_dummy.db"
 
 
