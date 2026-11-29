@@ -1,0 +1,201 @@
+﻿id_mahasiswa;status;semester_aktif;peminatan_saat_ini;rekomendasi;cadangan;skor_KCV;skor_KBJ;skor_RPL;selisih_skor;sesuai_pilihan;alasan
+M0001;Aktif;5;RPL;RPL;KCV;0.0403;-0.5308;0.4557;0.4154;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.62).
+M0002;Aktif;5;KBJ;KBJ;KCV;-0.2415;0.5716;-0.4747;0.8131;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.09).
+M0003;Aktif;7;RPL;RPL;KCV;-0.2141;-0.6768;0.8292;10.433;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.35) dan Pemrograman (z=+0.56).
+M0004;Aktif;5;;KCV;RPL;0.3766;-0.4449;0.1898;0.1868;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.71) dan Kecerdasan dan Visualisasi (z=+1.00).
+M0005;Aktif;5;KCV;KBJ;KCV;-0.2041;0.4779;-0.4424;0.682;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0006;Aktif;7;KBJ;KBJ;RPL;-0.882;0.4732;0.3538;0.1193;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.60).
+M0007;Aktif;7;RPL;RPL;KCV;-0.3608;-0.5559;0.9683;13.291;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.20) dan Pemrograman (z=+1.35).
+M0008;Aktif;5;RPL;RPL;KBJ;-0.1773;-0.0502;0.0277;0.0779;TRUE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0009;Aktif;7;KCV;KCV;KBJ;0.3681;0.1052;-0.544;0.2629;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.21).
+M0010;Aktif;7;KBJ;KBJ;KCV;0.1789;0.3438;-0.4947;0.1649;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.77).
+M0011;Aktif;5;RPL;KBJ;RPL;-0.7728;0.4366;0.1397;0.2969;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.40).
+M0012;Aktif;7;RPL;KBJ;KCV;0.2568;0.3568;-0.4861;0.1;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.66).
+M0013;Aktif;5;;KBJ;RPL;-0.2657;0.1448;-0.124;0.2688;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0014;Aktif;5;KCV;RPL;KCV;0.1892;-0.3079;0.3131;0.1238;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+2.31) dan Rekayasa Perangkat Lunak (z=+1.64).
+M0015;Aktif;7;KBJ;RPL;KBJ;-0.9595;0.4081;0.4808;0.0727;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.39) dan Rekayasa Perangkat Lunak (z=+0.27).
+M0016;Aktif;7;RPL;KBJ;KCV;-0.1306;0.184;-0.2637;0.3146;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0017;Aktif;7;KCV;KBJ;RPL;-0.4736;0.581;0.1108;0.4702;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.08).
+M0018;Aktif;7;KCV;RPL;KBJ;-0.6073;0.0828;0.3067;0.2238;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.27).
+M0019;Aktif;5;KCV;KCV;RPL;0.4398;-0.1402;-0.1245;0.5643;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.25) dan Kecerdasan dan Visualisasi (z=+0.95).
+M0020;Aktif;5;;KBJ;KCV;-0.0768;0.4082;-0.4787;0.485;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0021;Aktif;5;;KCV;RPL;0.4162;-0.1689;-0.0377;0.4538;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.21) dan Kecerdasan dan Visualisasi (z=+1.05).
+M0022;Aktif;7;RPL;RPL;KBJ;-0.567;0.0993;0.5534;0.4541;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.65) dan Pemrograman (z=+1.26).
+M0023;Aktif;7;RPL;KBJ;RPL;-0.4306;0.2547;-0.0764;0.331;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0024;Aktif;7;KBJ;KCV;KBJ;0.8299;-0.1234;-0.5368;0.9532;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.97) dan Matematika (z=+0.73).
+M0025;Aktif;7;RPL;RPL;KCV;0.1953;-0.2759;0.2313;0.036;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.39) dan Pemrograman (z=+1.68).
+M0026;Aktif;5;RPL;RPL;KBJ;-0.8607;0.1649;0.5795;0.4146;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.60) dan Pemrograman (z=+0.25).
+M0027;Aktif;5;KBJ;KCV;KBJ;0.4496;0.1665;-0.5629;0.2831;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.13) dan Kecerdasan dan Visualisasi (z=+0.06).
+M0028;Aktif;7;RPL;RPL;KCV;0.2072;-0.2832;0.2679;0.0608;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.45) dan Pemrograman (z=+2.43).
+M0029;Aktif;7;KCV;KCV;RPL;0.5295;-0.3646;-0.178;0.7075;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.44).
+M0030;Aktif;5;;KCV;RPL;0.024;-0.2139;-0.0363;0.0602;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.40).
+M0031;Aktif;7;RPL;KBJ;RPL;-0.2043;0.0374;-0.0203;0.0577;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0032;Aktif;7;;KBJ;RPL;-0.5249;0.7531;-0.1718;0.925;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.65).
+M0033;Aktif;5;KCV;KBJ;KCV;0.4267;0.4289;-0.8234;0.0021;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.44).
+M0034;Aktif;7;RPL;KBJ;RPL;-0.7331;0.4707;0.3227;0.148;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.83).
+M0035;Aktif;5;KCV;KCV;KBJ;0.485;0.2395;-0.8164;0.2455;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.69).
+M0036;Aktif;5;;RPL;KCV;0.3685;-0.6098;0.3992;0.0307;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.27).
+M0037;Aktif;7;KBJ;KBJ;RPL;-0.3224;0.1552;-0.0256;0.1808;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0038;Aktif;5;;RPL;KBJ;-0.4211;-0.1668;0.6638;0.8306;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.15) dan Pemrograman (z=+1.30).
+M0039;Aktif;7;KBJ;KBJ;KCV;0.0062;0.5502;-0.6441;0.544;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.03).
+M0040;Aktif;5;KCV;KBJ;KCV;-0.095;0.738;-0.5407;0.833;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.78).
+M0041;Aktif;5;KCV;KBJ;KCV;0.2559;0.5489;-0.8853;0.2931;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.14).
+M0042;Aktif;7;KBJ;KCV;KBJ;0.1153;0.0528;0.0382;0.0625;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.56) dan Matematika (z=+1.30).
+M0043;Aktif;5;KBJ;KCV;KBJ;0.5149;0.0151;-0.4045;0.4998;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+2.00) dan Matematika (z=+1.88).
+M0044;Aktif;5;;KBJ;KCV;-0.0331;0.2351;-0.3784;0.2682;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0045;Aktif;5;RPL;RPL;KCV;0.1105;-0.0794;0.165;0.0545;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.42) dan Pemrograman (z=+1.45).
+M0046;Aktif;7;KCV;KCV;RPL;0.1766;-0.1588;0.1735;0.0031;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.09) dan Matematika (z=+1.12).
+M0047;Aktif;7;RPL;RPL;KCV;0.1241;-0.7292;0.5221;0.3981;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.38) dan Rekayasa Perangkat Lunak (z=+0.17).
+M0048;Aktif;7;;KCV;RPL;0.3001;-0.2324;0.1665;0.1336;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.26) dan Matematika (z=+1.43).
+M0049;Aktif;7;;RPL;KCV;-0.1328;-0.2413;0.3851;0.5178;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.37) dan Pemrograman (z=+0.39).
+M0050;Aktif;5;RPL;RPL;KBJ;-0.9225;0.0984;0.7752;0.6768;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.66) dan Pemrograman (z=+0.62).
+M0051;Aktif;5;KCV;KCV;KBJ;0.6659;-0.1736;-0.2566;0.8395;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.70) dan Matematika (z=+1.28).
+M0052;Aktif;7;KCV;KCV;KBJ;0.9456;-0.1656;-0.7428;11.112;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.28) dan Matematika (z=+1.21).
+M0053;Aktif;7;RPL;RPL;KCV;0.4324;-0.855;0.474;0.0416;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.33) dan Pemrograman (z=+0.86).
+M0054;Aktif;7;RPL;RPL;KCV;-0.001;-0.4545;0.448;0.449;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.44).
+M0055;Aktif;5;KCV;KCV;KBJ;0.8184;-0.1456;-0.6423;0.964;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.62) dan Matematika (z=+0.48).
+M0056;Aktif;7;RPL;KBJ;RPL;-0.0551;0.0548;0.0225;0.0323;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0057;Aktif;7;KBJ;KBJ;RPL;0.015;0.1335;0.1056;0.0278;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+2.23).
+M0058;Aktif;7;RPL;KCV;RPL;0.3511;-0.3487;0.1789;0.1722;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.18) dan Kecerdasan dan Visualisasi (z=+0.90).
+M0059;Aktif;7;KCV;RPL;KCV;-0.0227;-0.7203;0.5902;0.6129;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.32) dan Pemrograman (z=+0.10).
+M0060;Aktif;5;;KCV;KBJ;0.8439;0.0128;-0.7908;0.8311;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.79) dan Matematika (z=+0.95).
+M0061;Aktif;7;;RPL;KBJ;-0.3015;-0.1764;0.5683;0.7447;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.83) dan Pemrograman (z=+1.38).
+M0062;Aktif;7;;KBJ;KCV;-0.0113;0.6685;-0.7194;0.6798;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.71).
+M0063;Aktif;5;KCV;KCV;RPL;0.6079;-0.5038;0.0518;0.5561;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.41) dan Kecerdasan dan Visualisasi (z=+0.17).
+M0064;Aktif;7;KCV;KCV;KBJ;0.5181;0.1458;-0.5252;0.3723;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.09) dan Kecerdasan dan Visualisasi (z=+0.48).
+M0065;Aktif;5;KCV;KBJ;KCV;-0.1446;0.1144;-0.1986;0.259;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0066;Aktif;5;RPL;RPL;KCV;0.0022;-0.4852;0.493;0.4907;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.02).
+M0067;Aktif;7;KCV;KCV;RPL;0.6488;-0.3001;-0.2525;0.9013;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.81) dan Matematika (z=+0.45).
+M0068;Aktif;7;RPL;RPL;KCV;0.0691;-0.2494;0.2986;0.2295;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.92) dan Pemrograman (z=+0.64).
+M0069;Aktif;7;RPL;RPL;KCV;0.2822;-0.6371;0.3703;0.0882;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.23) dan Pemrograman (z=+0.47).
+M0070;Aktif;5;KCV;KCV;RPL;-0.0175;-0.1722;-0.0364;0.0189;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.16).
+M0071;Aktif;7;KBJ;KBJ;KCV;-0.0619;0.704;-0.7396;0.7659;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.58).
+M0072;Aktif;5;RPL;RPL;KCV;0.2889;-0.4813;0.3816;0.0926;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.89) dan Rekayasa Perangkat Lunak (z=+1.17).
+M0073;Aktif;7;KCV;KCV;KBJ;0.5695;0.1075;-0.6817;0.462;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.47).
+M0074;Aktif;7;RPL;KBJ;RPL;-0.2481;0.6358;-0.2303;0.8661;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.61).
+M0075;Aktif;7;RPL;RPL;KBJ;-0.4145;0.0563;0.5144;0.4581;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.69) dan Rekayasa Perangkat Lunak (z=+1.19).
+M0076;Aktif;7;;KBJ;KCV;0.3168;0.5622;-0.6704;0.2454;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.09).
+M0077;Aktif;5;KBJ;KBJ;RPL;-0.285;0.1092;-0.0313;0.1405;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0078;Aktif;5;RPL;KCV;RPL;0.2785;-0.3301;0.2399;0.0387;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+2.65) dan Matematika (z=+1.56).
+M0079;Aktif;5;;KBJ;KCV;0.0262;0.5927;-0.7237;0.5665;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.54).
+M0080;Aktif;7;;KCV;KBJ;0.7853;-0.2735;-0.5079;10.588;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+2.30).
+M0081;Aktif;5;KCV;KCV;RPL;0.2191;-0.1158;-0.098;0.3171;TRUE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0082;Aktif;7;;KBJ;KCV;-0.0289;0.6735;-0.5303;0.7024;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.82).
+M0083;Aktif;7;;KCV;RPL;0.418;-0.7111;0.3895;0.0285;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.71) dan Matematika (z=+0.61).
+M0084;Aktif;5;KCV;KCV;RPL;0.6118;-0.2586;-0.1736;0.7854;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+2.29) dan Matematika (z=+1.88).
+M0085;Aktif;5;RPL;RPL;KCV;0.0487;-0.6642;0.6188;0.5701;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.50) dan Rekayasa Perangkat Lunak (z=+0.10).
+M0086;Aktif;5;KBJ;KBJ;RPL;-0.4515;0.8345;-0.4489;12.833;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.70).
+M0087;Aktif;5;KBJ;KBJ;RPL;-0.5176;0.2415;0.1604;0.0811;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.62).
+M0088;Aktif;7;RPL;RPL;KCV;0.211;-0.6381;0.531;0.32;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.10) dan Pemrograman (z=+1.25).
+M0089;Aktif;5;KCV;KCV;RPL;0.2086;-0.5023;0.0864;0.1222;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.28).
+M0090;Aktif;7;;KCV;KBJ;0.3776;0.3052;-0.6664;0.0724;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.77) dan Matematika (z=+0.81).
+M0091;Aktif;7;KCV;KCV;RPL;0.8086;-0.6566;-0.0161;0.8247;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.01) dan Matematika (z=+0.82).
+M0092;Aktif;7;;KBJ;RPL;-0.6959;0.8435;-0.1331;0.9765;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.21).
+M0093;Aktif;7;KCV;KBJ;KCV;-0.1058;0.2986;-0.3591;0.4044;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0094;Aktif;7;;KCV;RPL;0.4216;-0.5713;0.2732;0.1485;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.92) dan Kecerdasan dan Visualisasi (z=+2.24).
+M0095;Aktif;7;KCV;RPL;KCV;-0.0773;-0.4596;0.6762;0.7534;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.86) dan Rekayasa Perangkat Lunak (z=+0.08).
+M0096;Aktif;5;;KBJ;KCV;-0.2715;0.3955;-0.2804;0.667;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0097;Aktif;7;RPL;KBJ;RPL;-0.3768;0.317;-0.1335;0.4505;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0098;Aktif;5;RPL;RPL;KBJ;-0.4763;-0.333;0.6388;0.9717;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.27).
+M0099;Aktif;7;RPL;RPL;KBJ;-0.2961;-0.178;0.2514;0.4294;TRUE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0100;Aktif;5;;KBJ;KCV;-0.0932;0.4574;-0.3838;0.5506;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0101;Aktif;7;KCV;KBJ;RPL;-0.2952;0.0965;-0.034;0.1306;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0102;Aktif;7;KCV;KCV;KBJ;0.6185;-0.126;-0.3231;0.7445;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.39) dan Matematika (z=+1.67).
+M0103;Aktif;5;RPL;KBJ;RPL;-0.3408;0.1854;-0.0028;0.1883;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0104;Aktif;5;;KBJ;RPL;-0.4386;0.3714;-0.1293;0.5007;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0105;Aktif;5;KBJ;KBJ;KCV;0.0005;0.3108;-0.5229;0.3104;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0106;Aktif;7;KCV;KCV;KBJ;0.2395;-0.0663;-0.2953;0.3058;TRUE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0107;Aktif;5;KCV;KCV;KBJ;0.7358;-0.2771;-0.2977;10.129;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.40) dan Matematika (z=+0.03).
+M0108;Aktif;7;KBJ;KBJ;RPL;-0.3677;0.3746;-0.225;0.5996;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0109;Aktif;5;RPL;RPL;KCV;-0.0852;-0.3332;0.3808;0.4661;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.71).
+M0110;Aktif;5;KCV;RPL;KCV;0.4223;-0.9367;0.474;0.0517;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.36) dan Pemrograman (z=+0.04).
+M0111;Aktif;7;KCV;KCV;KBJ;0.2491;0.1783;-0.3965;0.0709;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.59).
+M0112;Aktif;5;;KBJ;KCV;-0.058;0.5664;-0.6415;0.6244;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0113;Aktif;5;KCV;KCV;KBJ;0.495;0.0874;-0.5443;0.4077;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+2.29) dan Matematika (z=+1.14).
+M0114;Aktif;5;;RPL;KCV;0.1858;-0.6154;0.5339;0.348;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.66) dan Pemrograman (z=+0.42).
+M0115;Aktif;5;KBJ;RPL;KCV;0.1049;-0.2514;0.3654;0.2605;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.54) dan Rekayasa Perangkat Lunak (z=+0.16).
+M0116;Aktif;5;RPL;RPL;KCV;0.2307;-0.6497;0.5633;0.3326;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.08) dan Pemrograman (z=+1.07).
+M0117;Aktif;7;KBJ;KCV;KBJ;0.4983;0.4679;-0.7863;0.0305;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.81) dan Kecerdasan dan Visualisasi (z=+0.62).
+M0118;Aktif;5;;KCV;KBJ;0.3216;-0.1859;-0.2863;0.5075;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.41).
+M0119;Aktif;5;KCV;KCV;KBJ;0.4078;-0.183;-0.3;0.5907;TRUE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0120;Aktif;7;RPL;RPL;KBJ;-0.4468;-0.1174;0.3576;0.475;TRUE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0121;Aktif;5;KCV;KBJ;KCV;-0.0098;0.3701;-0.469;0.3798;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0122;Aktif;5;RPL;RPL;KBJ;-0.3778;-0.1585;0.6608;0.8193;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.29) dan Rekayasa Perangkat Lunak (z=+0.36).
+M0123;Aktif;7;;RPL;KBJ;-0.4381;0.3173;0.3334;0.0161;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.37) dan Rekayasa Perangkat Lunak (z=+0.17).
+M0124;Aktif;5;;RPL;KCV;0.0079;-0.8325;0.8472;0.8393;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.68) dan Pemrograman (z=+0.76).
+M0125;Aktif;5;;RPL;KCV;0.1537;-0.3653;0.3758;0.2221;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.96) dan Pemrograman (z=+1.64).
+M0126;Aktif;7;KCV;KCV;KBJ;0.1894;0.1084;-0.1708;0.0809;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.76).
+M0127;Aktif;7;;RPL;KCV;0.1265;-0.1583;0.1861;0.0596;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.54) dan Pemrograman (z=+1.54).
+M0128;Aktif;5;RPL;RPL;KBJ;-0.7522;0.1548;0.5293;0.3745;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.53) dan Pemrograman (z=+0.30).
+M0129;Aktif;7;KBJ;KBJ;KCV;-0.0988;0.7073;-0.7356;0.8061;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.82).
+M0130;Aktif;5;KCV;RPL;KCV;0.0036;-0.0295;0.2149;0.2113;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.30) dan Pemrograman (z=+1.17).
+M0131;Aktif;5;;RPL;KBJ;-0.2742;0.2311;0.298;0.0668;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.34).
+M0132;Aktif;7;;RPL;KBJ;-0.2335;-0.0078;0.0439;0.0517;;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0133;Aktif;7;;KCV;KBJ;0.1862;0.1719;-0.5555;0.0143;;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0134;Aktif;7;RPL;RPL;KCV;-0.1951;-0.3348;0.364;0.5592;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.02).
+M0135;Aktif;7;RPL;KBJ;KCV;0.0352;0.2325;-0.0671;0.1974;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.00).
+M0136;Aktif;5;KBJ;KBJ;KCV;0.0309;0.4097;-0.6313;0.3788;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0137;Aktif;7;RPL;RPL;KCV;0.1279;-0.6404;0.6147;0.4869;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.13) dan Pemrograman (z=+0.72).
+M0138;Aktif;5;KBJ;KBJ;KCV;0.1887;0.2671;-0.3999;0.0784;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.18).
+M0139;Aktif;5;RPL;RPL;KCV;0.1626;-0.2862;0.3093;0.1468;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.03) dan Pemrograman (z=+1.93).
+M0140;Aktif;5;KCV;KCV;KBJ;0.3068;0.1638;-0.5406;0.1431;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.04).
+M0141;Aktif;5;KCV;KCV;RPL;0.5348;-0.2791;-0.0985;0.6333;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.37) dan Matematika (z=+0.14).
+M0142;Aktif;5;RPL;KBJ;RPL;-0.3537;0.1038;-0.0005;0.1043;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0143;Aktif;5;KBJ;KBJ;KCV;0.1692;0.4797;-0.6458;0.3105;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.57).
+M0144;Aktif;5;;KBJ;RPL;-0.1693;0.0791;-0.1201;0.1992;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0145;Aktif;7;KBJ;KBJ;KCV;0.0566;0.4267;-0.5636;0.3701;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.14).
+M0146;Aktif;5;KCV;KCV;KBJ;0.4443;-0.1262;-0.4411;0.5705;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.48).
+M0147;Aktif;7;;RPL;KCV;-0.0788;-0.1987;0.005;0.0839;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.56).
+M0148;Aktif;7;KCV;KCV;RPL;0.5377;-0.3732;-0.0363;0.574;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.24) dan Kecerdasan dan Visualisasi (z=+0.73).
+M0149;Aktif;5;KCV;KBJ;KCV;0.087;0.4877;-0.4147;0.4006;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.48).
+M0150;Aktif;7;RPL;RPL;KCV;-0.0698;-0.135;-0.049;0.0207;TRUE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0151;Aktif;5;RPL;KBJ;KCV;-0.1896;0.8696;-0.7055;10.592;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.88).
+M0152;Aktif;7;;KCV;RPL;0.3856;-0.3488;0.107;0.2786;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.69) dan Matematika (z=+1.10).
+M0153;Aktif;5;KCV;KBJ;KCV;-0.1179;0.2991;-0.352;0.417;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0154;Aktif;7;KCV;KCV;RPL;0.433;-0.8203;0.4193;0.0137;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.12) dan Kecerdasan dan Visualisasi (z=+0.56).
+M0155;Aktif;7;KCV;KCV;KBJ;0.0036;-0.0643;-0.11;0.0679;TRUE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0156;Aktif;7;RPL;RPL;KCV;0.1127;-0.3843;0.4882;0.3755;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.55) dan Rekayasa Perangkat Lunak (z=+0.09).
+M0157;Aktif;7;RPL;KCV;RPL;0.2688;-0.2017;0.1986;0.0702;FALSE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.18) dan Matematika (z=+0.67).
+M0158;Aktif;7;RPL;RPL;KCV;-0.2693;-0.5285;0.7652;10.345;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.37) dan Pemrograman (z=+0.40).
+M0159;Aktif;7;;RPL;KCV;0.2485;-0.5116;0.3287;0.0802;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.54).
+M0160;Aktif;7;KBJ;KBJ;RPL;-0.5669;0.7622;-0.221;0.9832;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.29).
+M0161;Aktif;5;RPL;RPL;KBJ;-0.3406;0.0092;0.1165;0.1073;TRUE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0162;Aktif;5;RPL;KBJ;KCV;-0.1172;0.4764;-0.3916;0.5936;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0163;Aktif;5;KBJ;KBJ;RPL;-0.7736;0.7186;0.0766;0.6419;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.87).
+M0164;Aktif;7;RPL;RPL;KBJ;-0.3373;0.0139;0.5329;0.519;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.93) dan Rekayasa Perangkat Lunak (z=+0.54).
+M0165;Aktif;5;;RPL;KBJ;-0.1749;-0.0463;-0.0003;0.0461;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.17).
+M0166;Aktif;5;;RPL;KBJ;-0.2931;-0.1;0.1542;0.2542;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+0.18).
+M0167;Aktif;7;KBJ;KBJ;KCV;0.0007;0.4494;-0.5962;0.4487;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0168;Aktif;5;RPL;KBJ;RPL;-0.3583;0.6134;-0.3326;0.946;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.06).
+M0169;Aktif;5;;KBJ;KCV;0.11;0.1113;-0.1237;0.0013;;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.62).
+M0170;Aktif;5;KCV;RPL;KCV;0.1705;-0.4835;0.5205;0.35;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.36) dan Rekayasa Perangkat Lunak (z=+0.24).
+M0171;Aktif;5;KBJ;KBJ;KCV;-0.1116;0.7806;-0.575;0.8922;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.35).
+M0172;Aktif;7;KBJ;RPL;KCV;0.0735;-0.2679;0.3522;0.2787;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.32) dan Pemrograman (z=+0.83).
+M0173;Aktif;7;;RPL;KBJ;-0.2515;-0.0882;0.0873;0.1755;;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0174;Aktif;7;KCV;KBJ;RPL;-0.3417;0.2585;-0.0699;0.3283;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0175;Aktif;5;KCV;RPL;KBJ;-0.4228;0.0115;0.2589;0.2474;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.01).
+M0176;Aktif;7;KCV;KCV;RPL;0.8965;-0.4691;-0.2779;11.744;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.74) dan Matematika (z=+0.89).
+M0177;Aktif;7;KCV;KBJ;RPL;-0.2238;0.2406;-0.1708;0.4114;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+0.09).
+M0178;Aktif;7;KCV;KCV;KBJ;0.5112;0.1478;-0.4562;0.3634;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+1.40) dan Matematika (z=+0.36).
+M0179;Aktif;7;KCV;KCV;RPL;0.4601;-0.6124;-0.0322;0.4924;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.67).
+M0180;Aktif;7;;RPL;KBJ;-0.2298;-0.0456;0.4534;0.499;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.46) dan Pemrograman (z=+2.36).
+M0181;Aktif;7;KCV;RPL;KBJ;-0.1584;0.0046;0.0176;0.013;FALSE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0182;Aktif;7;KBJ;KBJ;RPL;-0.6383;0.6433;-0.0065;0.6498;TRUE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.56).
+M0183;Aktif;7;KBJ;KCV;KBJ;0.3148;-0.0021;-0.4787;0.3169;FALSE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0184;Aktif;7;;KBJ;RPL;-0.2404;0.1565;-0.0476;0.2041;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0185;Aktif;5;;RPL;KBJ;-0.0721;-0.0555;0.3221;0.3776;;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+2.17) dan Pemrograman (z=+2.33).
+M0186;Aktif;7;;KBJ;KCV;0.2369;0.2473;-0.6618;0.0104;;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0187;Aktif;5;KCV;KBJ;KCV;-0.0583;0.0487;-0.1926;0.107;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0188;Aktif;7;KCV;KCV;KBJ;0.3858;0.0274;-0.2494;0.3584;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+1.49).
+M0189;Aktif;5;KCV;KCV;RPL;0.4271;-0.3388;-0.0055;0.4326;TRUE;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+2.37) dan Kecerdasan dan Visualisasi (z=+0.97).
+M0190;Aktif;5;KCV;KCV;RPL;0.16;-0.4779;0.0929;0.067;TRUE;Pola profil nilai paling mirip dengan alumni KCV yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0191;Aktif;5;KBJ;KBJ;RPL;-0.2669;0.2835;-0.2348;0.5183;TRUE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0192;Aktif;5;KCV;KBJ;KCV;-0.0817;0.3621;-0.4696;0.4438;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0193;Aktif;7;KCV;RPL;KCV;-0.3796;-0.53;0.9505;13.301;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+0.86) dan Rekayasa Perangkat Lunak (z=+0.60).
+M0194;Aktif;5;;KCV;KBJ;0.384;0.3337;-0.8428;0.0503;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Matematika (z=+0.06) dan Kecerdasan dan Visualisasi (z=+0.02).
+M0195;Aktif;5;RPL;RPL;KCV;0.0357;0.0038;0.1834;0.1477;TRUE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Pemrograman (z=+1.36) dan Rekayasa Perangkat Lunak (z=+0.84).
+M0196;Aktif;7;KCV;RPL;KBJ;-0.2238;-0.0113;0.1258;0.1371;FALSE;Pola profil nilai paling mirip dengan alumni RPL yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0197;Aktif;5;RPL;KBJ;KCV;0.0783;0.5437;-0.4184;0.4654;FALSE;Profil nilai paling dekat dengan alumni KBJ yang lulus tepat waktu. Kekuatan yang sesuai: Jaringan (z=+1.66).
+M0198;Aktif;5;;KCV;RPL;0.5355;-0.35;-0.3283;0.8638;;Profil nilai paling dekat dengan alumni KCV yang lulus tepat waktu. Kekuatan yang sesuai: Kecerdasan dan Visualisasi (z=+0.73).
+M0199;Aktif;7;KCV;KBJ;KCV;0.0215;0.1619;-0.3713;0.1404;FALSE;Pola profil nilai paling mirip dengan alumni KBJ yang lulus tepat waktu, tetapi tidak ada rumpun yang menonjol di atas rata-rata angkatan.
+M0200;Aktif;5;KBJ;RPL;KBJ;-0.8045;0.2594;0.4896;0.2303;FALSE;Profil nilai paling dekat dengan alumni RPL yang lulus tepat waktu. Kekuatan yang sesuai: Rekayasa Perangkat Lunak (z=+1.13) dan Pemrograman (z=+0.32).
