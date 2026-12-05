@@ -1,0 +1,68 @@
+.app-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--lebar-sidebar);
+  background: var(--warna-sidebar);
+  color: #ffffff;
+  padding: 24px 16px;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.sidebar-judul {
+  padding: 0 8px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 16px;
+}
+
+.sidebar-judul h2 {
+  font-size: 18px;
+}
+
+.sidebar-judul p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-item {
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.menu-item.aktif {
+  background: var(--warna-sidebar-aktif);
+  color: #ffffff;
+}
+
+.konten {
+  margin-left: var(--lebar-sidebar);
+  padding: 32px;
+  flex: 1;
+}
+
+.judul-halaman {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.subjudul-halaman {
+  color: var(--warna-teks-redup);
+  margin-bottom: 24px;
+}
