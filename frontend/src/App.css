@@ -66,3 +66,46 @@
   color: var(--warna-teks-redup);
   margin-bottom: 24px;
 }
+
+.grid-statistik {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.kartu-statistik {
+  background: var(--warna-kartu);
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+}
+
+.kartu-statistik-judul {
+  font-size: 13px;
+  color: var(--warna-teks-redup);
+}
+
+.kartu-statistik-nilai {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.kartu-statistik-ket {
+  font-size: 12px;
+  color: var(--warna-teks-redup);
+}
+
+.kartu {
+  background: var(--warna-kartu);
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.kartu-judul {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
