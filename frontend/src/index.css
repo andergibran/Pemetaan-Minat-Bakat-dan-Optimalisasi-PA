@@ -1,0 +1,29 @@
+:root {
+  --warna-latar: #f4f6fa;
+  --warna-kartu: #ffffff;
+  --warna-sidebar: #1e2a44;
+  --warna-sidebar-aktif: #3b6cf6;
+  --warna-teks: #1f2937;
+  --warna-teks-redup: #6b7280;
+  --warna-garis: #e5e7eb;
+  --warna-utama: #3b6cf6;
+  --radius: 10px;
+  --lebar-sidebar: 240px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--warna-latar);
+  color: var(--warna-teks);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
