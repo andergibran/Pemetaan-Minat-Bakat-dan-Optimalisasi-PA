@@ -1,0 +1,1802 @@
+﻿[
+    {
+        "id_mahasiswa":  "M0001",
+        "Jaringan":  "77.64",
+        "Kecerdasan dan Visualisasi":  "82.77",
+        "Matematika":  "79.26",
+        "Pemrograman":  "77.42",
+        "Rekayasa Perangkat Lunak":  "90.64",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0002",
+        "Jaringan":  "77.83",
+        "Kecerdasan dan Visualisasi":  "74.69",
+        "Matematika":  "71.09",
+        "Pemrograman":  "71.08",
+        "Rekayasa Perangkat Lunak":  "71.13",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0003",
+        "Jaringan":  "71.89",
+        "Kecerdasan dan Visualisasi":  "74.48",
+        "Matematika":  "79.94",
+        "Pemrograman":  "82.96",
+        "Rekayasa Perangkat Lunak":  "88.55",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0004",
+        "Jaringan":  "79.6",
+        "Kecerdasan dan Visualisasi":  "86.13",
+        "Matematika":  "89.46",
+        "Pemrograman":  "83.97",
+        "Rekayasa Perangkat Lunak":  "88.66",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0005",
+        "Jaringan":  "75.61",
+        "Kecerdasan dan Visualisasi":  "68.46",
+        "Matematika":  "76.64",
+        "Pemrograman":  "71.28",
+        "Rekayasa Perangkat Lunak":  "70.3",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0006",
+        "Jaringan":  "89.58",
+        "Kecerdasan dan Visualisasi":  "70.44",
+        "Matematika":  "69.3",
+        "Pemrograman":  "77.08",
+        "Rekayasa Perangkat Lunak":  "87.64",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0007",
+        "Jaringan":  "73.41",
+        "Kecerdasan dan Visualisasi":  "77.24",
+        "Matematika":  "75.03",
+        "Pemrograman":  "88.9",
+        "Rekayasa Perangkat Lunak":  "87.46",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0008",
+        "Jaringan":  "48.85",
+        "Kecerdasan dan Visualisasi":  "60.85",
+        "Matematika":  "52.34",
+        "Pemrograman":  "62.25",
+        "Rekayasa Perangkat Lunak":  "64.64",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0009",
+        "Jaringan":  "67.7",
+        "Kecerdasan dan Visualisasi":  "80.08",
+        "Matematika":  "72.56",
+        "Pemrograman":  "72.0",
+        "Rekayasa Perangkat Lunak":  "61.77",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0010",
+        "Jaringan":  "83.09",
+        "Kecerdasan dan Visualisasi":  "83.21",
+        "Matematika":  "78.05",
+        "Pemrograman":  "74.15",
+        "Rekayasa Perangkat Lunak":  "79.57",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0011",
+        "Jaringan":  "80.27",
+        "Kecerdasan dan Visualisasi":  "63.96",
+        "Matematika":  "71.05",
+        "Pemrograman":  "71.52",
+        "Rekayasa Perangkat Lunak":  "80.95",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0012",
+        "Jaringan":  "82.22",
+        "Kecerdasan dan Visualisasi":  "81.9",
+        "Matematika":  "79.82",
+        "Pemrograman":  "77.45",
+        "Rekayasa Perangkat Lunak":  "78.69",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0013",
+        "Jaringan":  "70.56",
+        "Kecerdasan dan Visualisasi":  "69.3",
+        "Matematika":  "70.31",
+        "Pemrograman":  "68.04",
+        "Rekayasa Perangkat Lunak":  "74.62",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0014",
+        "Jaringan":  "84.34",
+        "Kecerdasan dan Visualisasi":  "88.25",
+        "Matematika":  "92.36",
+        "Pemrograman":  "96.1",
+        "Rekayasa Perangkat Lunak":  "90.82",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0015",
+        "Jaringan":  "80.49",
+        "Kecerdasan dan Visualisasi":  "66.34",
+        "Matematika":  "71.49",
+        "Pemrograman":  "81.64",
+        "Rekayasa Perangkat Lunak":  "80.3",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0016",
+        "Jaringan":  "68.54",
+        "Kecerdasan dan Visualisasi":  "69.96",
+        "Matematika":  "68.43",
+        "Pemrograman":  "66.48",
+        "Rekayasa Perangkat Lunak":  "69.25",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0017",
+        "Jaringan":  "85.53",
+        "Kecerdasan dan Visualisasi":  "78.49",
+        "Matematika":  "74.83",
+        "Pemrograman":  "86.3",
+        "Rekayasa Perangkat Lunak":  "75.72",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0018",
+        "Jaringan":  "75.12",
+        "Kecerdasan dan Visualisasi":  "73.81",
+        "Matematika":  "70.5",
+        "Pemrograman":  "74.78",
+        "Rekayasa Perangkat Lunak":  "80.25",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0019",
+        "Jaringan":  "83.59",
+        "Kecerdasan dan Visualisasi":  "85.68",
+        "Matematika":  "93.23",
+        "Pemrograman":  "84.99",
+        "Rekayasa Perangkat Lunak":  "81.86",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0020",
+        "Jaringan":  "73.25",
+        "Kecerdasan dan Visualisasi":  "68.7",
+        "Matematika":  "76.05",
+        "Pemrograman":  "71.26",
+        "Rekayasa Perangkat Lunak":  "66.75",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0021",
+        "Jaringan":  "82.94",
+        "Kecerdasan dan Visualisasi":  "86.51",
+        "Matematika":  "92.9",
+        "Pemrograman":  "89.38",
+        "Rekayasa Perangkat Lunak":  "80.7",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0022",
+        "Jaringan":  "87.97",
+        "Kecerdasan dan Visualisasi":  "71.85",
+        "Matematika":  "81.38",
+        "Pemrograman":  "88.17",
+        "Rekayasa Perangkat Lunak":  "90.87",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0023",
+        "Jaringan":  "76.97",
+        "Kecerdasan dan Visualisasi":  "72.43",
+        "Matematika":  "76.55",
+        "Pemrograman":  "72.72",
+        "Rekayasa Perangkat Lunak":  "79.59",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0024",
+        "Jaringan":  "78.34",
+        "Kecerdasan dan Visualisasi":  "85.86",
+        "Matematika":  "82.6",
+        "Pemrograman":  "79.13",
+        "Rekayasa Perangkat Lunak":  "75.76",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0025",
+        "Jaringan":  "87.97",
+        "Kecerdasan dan Visualisasi":  "89.15",
+        "Matematika":  "96.73",
+        "Pemrograman":  "91.35",
+        "Rekayasa Perangkat Lunak":  "96.56",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0026",
+        "Jaringan":  "77.69",
+        "Kecerdasan dan Visualisasi":  "66.31",
+        "Matematika":  "74.63",
+        "Pemrograman":  "80.61",
+        "Rekayasa Perangkat Lunak":  "82.79",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0027",
+        "Jaringan":  "73.47",
+        "Kecerdasan dan Visualisasi":  "78.93",
+        "Matematika":  "78.44",
+        "Pemrograman":  "79.48",
+        "Rekayasa Perangkat Lunak":  "67.63",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0028",
+        "Jaringan":  "90.06",
+        "Kecerdasan dan Visualisasi":  "98.67",
+        "Matematika":  "91.62",
+        "Pemrograman":  "96.94",
+        "Rekayasa Perangkat Lunak":  "97.04",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0029",
+        "Jaringan":  "68.38",
+        "Kecerdasan dan Visualisasi":  "89.44",
+        "Matematika":  "71.01",
+        "Pemrograman":  "76.19",
+        "Rekayasa Perangkat Lunak":  "73.12",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0030",
+        "Jaringan":  "73.98",
+        "Kecerdasan dan Visualisasi":  "73.95",
+        "Matematika":  "80.32",
+        "Pemrograman":  "74.76",
+        "Rekayasa Perangkat Lunak":  "79.74",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0031",
+        "Jaringan":  "69.28",
+        "Kecerdasan dan Visualisasi":  "76.76",
+        "Matematika":  "61.02",
+        "Pemrograman":  "67.44",
+        "Rekayasa Perangkat Lunak":  "75.1",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0032",
+        "Jaringan":  "89.96",
+        "Kecerdasan dan Visualisasi":  "72.15",
+        "Matematika":  "80.65",
+        "Pemrograman":  "78.62",
+        "Rekayasa Perangkat Lunak":  "78.89",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0033",
+        "Jaringan":  "80.53",
+        "Kecerdasan dan Visualisasi":  "86.42",
+        "Matematika":  "74.93",
+        "Pemrograman":  "71.91",
+        "Rekayasa Perangkat Lunak":  "68.48",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0034",
+        "Jaringan":  "83.59",
+        "Kecerdasan dan Visualisasi":  "77.0",
+        "Matematika":  "66.0",
+        "Pemrograman":  "83.43",
+        "Rekayasa Perangkat Lunak":  "77.63",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0035",
+        "Jaringan":  "75.72",
+        "Kecerdasan dan Visualisasi":  "83.72",
+        "Matematika":  "75.86",
+        "Pemrograman":  "66.95",
+        "Rekayasa Perangkat Lunak":  "69.21",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0036",
+        "Jaringan":  "70.69",
+        "Kecerdasan dan Visualisasi":  "83.35",
+        "Matematika":  "78.24",
+        "Pemrograman":  "88.26",
+        "Rekayasa Perangkat Lunak":  "77.27",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0037",
+        "Jaringan":  "66.41",
+        "Kecerdasan dan Visualisasi":  "62.01",
+        "Matematika":  "69.34",
+        "Pemrograman":  "71.75",
+        "Rekayasa Perangkat Lunak":  "69.39",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0038",
+        "Jaringan":  "84.64",
+        "Kecerdasan dan Visualisasi":  "75.22",
+        "Matematika":  "81.83",
+        "Pemrograman":  "88.46",
+        "Rekayasa Perangkat Lunak":  "94.73",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0039",
+        "Jaringan":  "77.32",
+        "Kecerdasan dan Visualisasi":  "77.51",
+        "Matematika":  "72.9",
+        "Pemrograman":  "72.77",
+        "Rekayasa Perangkat Lunak":  "69.5",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0040",
+        "Jaringan":  "83.2",
+        "Kecerdasan dan Visualisasi":  "79.99",
+        "Matematika":  "77.99",
+        "Pemrograman":  "77.2",
+        "Rekayasa Perangkat Lunak":  "77.41",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0041",
+        "Jaringan":  "78.2",
+        "Kecerdasan dan Visualisasi":  "78.01",
+        "Matematika":  "77.25",
+        "Pemrograman":  "70.62",
+        "Rekayasa Perangkat Lunak":  "68.81",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0042",
+        "Jaringan":  "93.09",
+        "Kecerdasan dan Visualisasi":  "90.39",
+        "Matematika":  "86.58",
+        "Pemrograman":  "87.75",
+        "Rekayasa Perangkat Lunak":  "86.7",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0043",
+        "Jaringan":  "88.89",
+        "Kecerdasan dan Visualisasi":  "93.68",
+        "Matematika":  "90.61",
+        "Pemrograman":  "75.42",
+        "Rekayasa Perangkat Lunak":  "82.48",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0044",
+        "Jaringan":  "60.11",
+        "Kecerdasan dan Visualisasi":  "67.43",
+        "Matematika":  "54.39",
+        "Pemrograman":  "50.54",
+        "Rekayasa Perangkat Lunak":  "51.89",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0045",
+        "Jaringan":  "90.33",
+        "Kecerdasan dan Visualisasi":  "88.55",
+        "Matematika":  "88.4",
+        "Pemrograman":  "89.63",
+        "Rekayasa Perangkat Lunak":  "89.14",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0046",
+        "Jaringan":  "85.3",
+        "Kecerdasan dan Visualisasi":  "86.75",
+        "Matematika":  "85.32",
+        "Pemrograman":  "86.2",
+        "Rekayasa Perangkat Lunak":  "86.38",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0047",
+        "Jaringan":  "64.58",
+        "Kecerdasan dan Visualisasi":  "79.25",
+        "Matematika":  "72.66",
+        "Pemrograman":  "81.62",
+        "Rekayasa Perangkat Lunak":  "79.49",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0048",
+        "Jaringan":  "82.7",
+        "Kecerdasan dan Visualisasi":  "88.04",
+        "Matematika":  "87.51",
+        "Pemrograman":  "91.78",
+        "Rekayasa Perangkat Lunak":  "82.81",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0049",
+        "Jaringan":  "79.78",
+        "Kecerdasan dan Visualisasi":  "73.89",
+        "Matematika":  "86.84",
+        "Pemrograman":  "81.69",
+        "Rekayasa Perangkat Lunak":  "88.74",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0050",
+        "Jaringan":  "78.25",
+        "Kecerdasan dan Visualisasi":  "70.35",
+        "Matematika":  "71.9",
+        "Pemrograman":  "83.41",
+        "Rekayasa Perangkat Lunak":  "83.28",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0051",
+        "Jaringan":  "76.67",
+        "Kecerdasan dan Visualisasi":  "91.45",
+        "Matematika":  "86.44",
+        "Pemrograman":  "89.7",
+        "Rekayasa Perangkat Lunak":  "69.73",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0052",
+        "Jaringan":  "72.1",
+        "Kecerdasan dan Visualisasi":  "88.2",
+        "Matematika":  "85.95",
+        "Pemrograman":  "73.3",
+        "Rekayasa Perangkat Lunak":  "68.69",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0053",
+        "Jaringan":  "69.12",
+        "Kecerdasan dan Visualisasi":  "84.02",
+        "Matematika":  "86.03",
+        "Pemrograman":  "85.23",
+        "Rekayasa Perangkat Lunak":  "88.42",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0054",
+        "Jaringan":  "77.23",
+        "Kecerdasan dan Visualisasi":  "87.42",
+        "Matematika":  "72.28",
+        "Pemrograman":  "78.05",
+        "Rekayasa Perangkat Lunak":  "89.24",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0055",
+        "Jaringan":  "71.17",
+        "Kecerdasan dan Visualisasi":  "83.18",
+        "Matematika":  "80.89",
+        "Pemrograman":  "76.94",
+        "Rekayasa Perangkat Lunak":  "68.8",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0056",
+        "Jaringan":  "75.57",
+        "Kecerdasan dan Visualisasi":  "72.8",
+        "Matematika":  "81.97",
+        "Pemrograman":  "81.75",
+        "Rekayasa Perangkat Lunak":  "75.69",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0057",
+        "Jaringan":  "94.48",
+        "Kecerdasan dan Visualisasi":  "90.46",
+        "Matematika":  "83.64",
+        "Pemrograman":  "95.16",
+        "Rekayasa Perangkat Lunak":  "82.57",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0058",
+        "Jaringan":  "80.38",
+        "Kecerdasan dan Visualisasi":  "85.35",
+        "Matematika":  "85.72",
+        "Pemrograman":  "85.21",
+        "Rekayasa Perangkat Lunak":  "84.33",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0059",
+        "Jaringan":  "68.41",
+        "Kecerdasan dan Visualisasi":  "76.2",
+        "Matematika":  "75.26",
+        "Pemrograman":  "79.49",
+        "Rekayasa Perangkat Lunak":  "80.63",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0060",
+        "Jaringan":  "78.19",
+        "Kecerdasan dan Visualisasi":  "84.5",
+        "Matematika":  "84.12",
+        "Pemrograman":  "74.84",
+        "Rekayasa Perangkat Lunak":  "74.5",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0061",
+        "Jaringan":  "83.53",
+        "Kecerdasan dan Visualisasi":  "74.17",
+        "Matematika":  "85.8",
+        "Pemrograman":  "89.11",
+        "Rekayasa Perangkat Lunak":  "92.26",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0062",
+        "Jaringan":  "82.68",
+        "Kecerdasan dan Visualisasi":  "80.43",
+        "Matematika":  "72.94",
+        "Pemrograman":  "69.79",
+        "Rekayasa Perangkat Lunak":  "71.89",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0063",
+        "Jaringan":  "76.31",
+        "Kecerdasan dan Visualisasi":  "79.8",
+        "Matematika":  "80.42",
+        "Pemrograman":  "80.64",
+        "Rekayasa Perangkat Lunak":  "78.5",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0064",
+        "Jaringan":  "83.45",
+        "Kecerdasan dan Visualisasi":  "82.11",
+        "Matematika":  "92.09",
+        "Pemrograman":  "79.44",
+        "Rekayasa Perangkat Lunak":  "74.73",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0065",
+        "Jaringan":  "55.14",
+        "Kecerdasan dan Visualisasi":  "54.96",
+        "Matematika":  "61.36",
+        "Pemrograman":  "51.95",
+        "Rekayasa Perangkat Lunak":  "62.01",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0066",
+        "Jaringan":  "66.81",
+        "Kecerdasan dan Visualisasi":  "76.18",
+        "Matematika":  "74.51",
+        "Pemrograman":  "86.41",
+        "Rekayasa Perangkat Lunak":  "75.55",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0067",
+        "Jaringan":  "79.27",
+        "Kecerdasan dan Visualisasi":  "92.23",
+        "Matematika":  "80.69",
+        "Pemrograman":  "76.42",
+        "Rekayasa Perangkat Lunak":  "81.6",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0068",
+        "Jaringan":  "85.74",
+        "Kecerdasan dan Visualisasi":  "87.16",
+        "Matematika":  "84.35",
+        "Pemrograman":  "83.55",
+        "Rekayasa Perangkat Lunak":  "92.96",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0069",
+        "Jaringan":  "73.17",
+        "Kecerdasan dan Visualisasi":  "78.4",
+        "Matematika":  "88.2",
+        "Pemrograman":  "82.25",
+        "Rekayasa Perangkat Lunak":  "87.69",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0070",
+        "Jaringan":  "72.36",
+        "Kecerdasan dan Visualisasi":  "67.67",
+        "Matematika":  "85.6",
+        "Pemrograman":  "64.55",
+        "Rekayasa Perangkat Lunak":  "87.26",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0071",
+        "Jaringan":  "81.64",
+        "Kecerdasan dan Visualisasi":  "78.19",
+        "Matematika":  "75.73",
+        "Pemrograman":  "71.24",
+        "Rekayasa Perangkat Lunak":  "74.54",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0072",
+        "Jaringan":  "77.91",
+        "Kecerdasan dan Visualisasi":  "87.34",
+        "Matematika":  "87.68",
+        "Pemrograman":  "92.9",
+        "Rekayasa Perangkat Lunak":  "87.19",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0073",
+        "Jaringan":  "69.84",
+        "Kecerdasan dan Visualisasi":  "76.08",
+        "Matematika":  "87.74",
+        "Pemrograman":  "74.83",
+        "Rekayasa Perangkat Lunak":  "60.53",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0074",
+        "Jaringan":  "81.83",
+        "Kecerdasan dan Visualisasi":  "80.41",
+        "Matematika":  "76.27",
+        "Pemrograman":  "79.14",
+        "Rekayasa Perangkat Lunak":  "77.9",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0075",
+        "Jaringan":  "86.79",
+        "Kecerdasan dan Visualisasi":  "75.12",
+        "Matematika":  "82.46",
+        "Pemrograman":  "91.39",
+        "Rekayasa Perangkat Lunak":  "87.36",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0076",
+        "Jaringan":  "85.58",
+        "Kecerdasan dan Visualisasi":  "82.41",
+        "Matematika":  "83.32",
+        "Pemrograman":  "81.86",
+        "Rekayasa Perangkat Lunak":  "67.75",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0077",
+        "Jaringan":  "70.31",
+        "Kecerdasan dan Visualisasi":  "73.85",
+        "Matematika":  "60.92",
+        "Pemrograman":  "65.53",
+        "Rekayasa Perangkat Lunak":  "75.61",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0078",
+        "Jaringan":  "86.56",
+        "Kecerdasan dan Visualisasi":  "98.7",
+        "Matematika":  "88.4",
+        "Pemrograman":  "92.92",
+        "Rekayasa Perangkat Lunak":  "93.83",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0079",
+        "Jaringan":  "81.32",
+        "Kecerdasan dan Visualisasi":  "79.49",
+        "Matematika":  "75.6",
+        "Pemrograman":  "70.41",
+        "Rekayasa Perangkat Lunak":  "75.3",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0080",
+        "Jaringan":  "67.11",
+        "Kecerdasan dan Visualisasi":  "95.98",
+        "Matematika":  "75.66",
+        "Pemrograman":  "71.35",
+        "Rekayasa Perangkat Lunak":  "67.7",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0081",
+        "Jaringan":  "65.03",
+        "Kecerdasan dan Visualisasi":  "74.58",
+        "Matematika":  "76.4",
+        "Pemrograman":  "83.98",
+        "Rekayasa Perangkat Lunak":  "64.69",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0082",
+        "Jaringan":  "83.5",
+        "Kecerdasan dan Visualisasi":  "73.15",
+        "Matematika":  "83.5",
+        "Pemrograman":  "81.21",
+        "Rekayasa Perangkat Lunak":  "68.52",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0083",
+        "Jaringan":  "75.58",
+        "Kecerdasan dan Visualisasi":  "83.91",
+        "Matematika":  "81.77",
+        "Pemrograman":  "82.03",
+        "Rekayasa Perangkat Lunak":  "84.71",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0084",
+        "Jaringan":  "83.03",
+        "Kecerdasan dan Visualisasi":  "95.96",
+        "Matematika":  "90.61",
+        "Pemrograman":  "83.44",
+        "Rekayasa Perangkat Lunak":  "82.76",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0085",
+        "Jaringan":  "60.29",
+        "Kecerdasan dan Visualisasi":  "79.35",
+        "Matematika":  "70.97",
+        "Pemrograman":  "89.97",
+        "Rekayasa Perangkat Lunak":  "78.97",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0086",
+        "Jaringan":  "90.35",
+        "Kecerdasan dan Visualisasi":  "64.28",
+        "Matematika":  "79.98",
+        "Pemrograman":  "70.26",
+        "Rekayasa Perangkat Lunak":  "72.08",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0087",
+        "Jaringan":  "81.94",
+        "Kecerdasan dan Visualisasi":  "72.07",
+        "Matematika":  "80.07",
+        "Pemrograman":  "75.24",
+        "Rekayasa Perangkat Lunak":  "84.61",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0088",
+        "Jaringan":  "76.14",
+        "Kecerdasan dan Visualisasi":  "87.46",
+        "Matematika":  "85.29",
+        "Pemrograman":  "88.13",
+        "Rekayasa Perangkat Lunak":  "94.37",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0089",
+        "Jaringan":  "69.88",
+        "Kecerdasan dan Visualisasi":  "74.59",
+        "Matematika":  "79.51",
+        "Pemrograman":  "75.94",
+        "Rekayasa Perangkat Lunak":  "78.56",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0090",
+        "Jaringan":  "85.24",
+        "Kecerdasan dan Visualisasi":  "84.37",
+        "Matematika":  "83.19",
+        "Pemrograman":  "70.48",
+        "Rekayasa Perangkat Lunak":  "78.8",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0091",
+        "Jaringan":  "70.83",
+        "Kecerdasan dan Visualisasi":  "86.17",
+        "Matematika":  "83.22",
+        "Pemrograman":  "83.76",
+        "Rekayasa Perangkat Lunak":  "76.79",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0092",
+        "Jaringan":  "86.55",
+        "Kecerdasan dan Visualisasi":  "70.5",
+        "Matematika":  "67.73",
+        "Pemrograman":  "79.57",
+        "Rekayasa Perangkat Lunak":  "69.96",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0093",
+        "Jaringan":  "70.86",
+        "Kecerdasan dan Visualisasi":  "72.37",
+        "Matematika":  "67.52",
+        "Pemrograman":  "68.16",
+        "Rekayasa Perangkat Lunak":  "66.41",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0094",
+        "Jaringan":  "76.92",
+        "Kecerdasan dan Visualisasi":  "95.56",
+        "Matematika":  "97.88",
+        "Pemrograman":  "91.1",
+        "Rekayasa Perangkat Lunak":  "98.47",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0095",
+        "Jaringan":  "74.53",
+        "Kecerdasan dan Visualisasi":  "78.13",
+        "Matematika":  "77.64",
+        "Pemrograman":  "85.22",
+        "Rekayasa Perangkat Lunak":  "78.83",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0096",
+        "Jaringan":  "70.86",
+        "Kecerdasan dan Visualisasi":  "59.9",
+        "Matematika":  "72.21",
+        "Pemrograman":  "69.94",
+        "Rekayasa Perangkat Lunak":  "63.18",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0097",
+        "Jaringan":  "70.69",
+        "Kecerdasan dan Visualisasi":  "62.23",
+        "Matematika":  "69.67",
+        "Pemrograman":  "69.96",
+        "Rekayasa Perangkat Lunak":  "69.09",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0098",
+        "Jaringan":  "69.22",
+        "Kecerdasan dan Visualisasi":  "74.9",
+        "Matematika":  "63.61",
+        "Pemrograman":  "76.3",
+        "Rekayasa Perangkat Lunak":  "87.93",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0099",
+        "Jaringan":  "58.22",
+        "Kecerdasan dan Visualisasi":  "59.4",
+        "Matematika":  "68.88",
+        "Pemrograman":  "71.88",
+        "Rekayasa Perangkat Lunak":  "76.72",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0100",
+        "Jaringan":  "76.66",
+        "Kecerdasan dan Visualisasi":  "78.61",
+        "Matematika":  "70.96",
+        "Pemrograman":  "77.05",
+        "Rekayasa Perangkat Lunak":  "70.03",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0101",
+        "Jaringan":  "65.98",
+        "Kecerdasan dan Visualisasi":  "62.95",
+        "Matematika":  "68.98",
+        "Pemrograman":  "67.55",
+        "Rekayasa Perangkat Lunak":  "72.51",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0102",
+        "Jaringan":  "82.67",
+        "Kecerdasan dan Visualisasi":  "89.07",
+        "Matematika":  "89.14",
+        "Pemrograman":  "80.64",
+        "Rekayasa Perangkat Lunak":  "79.72",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0103",
+        "Jaringan":  "74.2",
+        "Kecerdasan dan Visualisasi":  "76.5",
+        "Matematika":  "66.95",
+        "Pemrograman":  "73.56",
+        "Rekayasa Perangkat Lunak":  "75.39",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0104",
+        "Jaringan":  "71.61",
+        "Kecerdasan dan Visualisasi":  "60.56",
+        "Matematika":  "61.73",
+        "Pemrograman":  "64.85",
+        "Rekayasa Perangkat Lunak":  "67.84",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0105",
+        "Jaringan":  "74.38",
+        "Kecerdasan dan Visualisasi":  "72.73",
+        "Matematika":  "76.83",
+        "Pemrograman":  "69.74",
+        "Rekayasa Perangkat Lunak":  "72.83",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0106",
+        "Jaringan":  "67.4",
+        "Kecerdasan dan Visualisasi":  "76.31",
+        "Matematika":  "73.82",
+        "Pemrograman":  "74.88",
+        "Rekayasa Perangkat Lunak":  "68.81",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0107",
+        "Jaringan":  "74.98",
+        "Kecerdasan dan Visualisasi":  "89.18",
+        "Matematika":  "77.73",
+        "Pemrograman":  "81.16",
+        "Rekayasa Perangkat Lunak":  "73.87",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0108",
+        "Jaringan":  "73.87",
+        "Kecerdasan dan Visualisasi":  "56.03",
+        "Matematika":  "74.59",
+        "Pemrograman":  "62.86",
+        "Rekayasa Perangkat Lunak":  "71.55",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0109",
+        "Jaringan":  "80.16",
+        "Kecerdasan dan Visualisasi":  "78.97",
+        "Matematika":  "82.53",
+        "Pemrograman":  "77.19",
+        "Rekayasa Perangkat Lunak":  "91.39",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0110",
+        "Jaringan":  "74.87",
+        "Kecerdasan dan Visualisasi":  "79.77",
+        "Matematika":  "78.77",
+        "Pemrograman":  "79.02",
+        "Rekayasa Perangkat Lunak":  "80.92",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0111",
+        "Jaringan":  "75.17",
+        "Kecerdasan dan Visualisasi":  "82.95",
+        "Matematika":  "71.92",
+        "Pemrograman":  "77.82",
+        "Rekayasa Perangkat Lunak":  "70.61",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0112",
+        "Jaringan":  "77.12",
+        "Kecerdasan dan Visualisasi":  "73.9",
+        "Matematika":  "73.46",
+        "Pemrograman":  "69.61",
+        "Rekayasa Perangkat Lunak":  "67.86",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0113",
+        "Jaringan":  "88.78",
+        "Kecerdasan dan Visualisasi":  "95.94",
+        "Matematika":  "85.45",
+        "Pemrograman":  "65.74",
+        "Rekayasa Perangkat Lunak":  "82.03",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0114",
+        "Jaringan":  "76.35",
+        "Kecerdasan dan Visualisasi":  "84.18",
+        "Matematika":  "76.55",
+        "Pemrograman":  "81.89",
+        "Rekayasa Perangkat Lunak":  "83.28",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0115",
+        "Jaringan":  "77.8",
+        "Kecerdasan dan Visualisasi":  "79.71",
+        "Matematika":  "83.32",
+        "Pemrograman":  "90.29",
+        "Rekayasa Perangkat Lunak":  "79.41",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0116",
+        "Jaringan":  "75.72",
+        "Kecerdasan dan Visualisasi":  "85.72",
+        "Matematika":  "80.34",
+        "Pemrograman":  "86.77",
+        "Rekayasa Perangkat Lunak":  "86.48",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0117",
+        "Jaringan":  "82.68",
+        "Kecerdasan dan Visualisasi":  "83.16",
+        "Matematika":  "83.15",
+        "Pemrograman":  "79.46",
+        "Rekayasa Perangkat Lunak":  "68.61",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0118",
+        "Jaringan":  "66.7",
+        "Kecerdasan dan Visualisasi":  "72.77",
+        "Matematika":  "80.42",
+        "Pemrograman":  "74.33",
+        "Rekayasa Perangkat Lunak":  "71.27",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0119",
+        "Jaringan":  "64.62",
+        "Kecerdasan dan Visualisasi":  "78.27",
+        "Matematika":  "75.17",
+        "Pemrograman":  "76.45",
+        "Rekayasa Perangkat Lunak":  "66.58",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0120",
+        "Jaringan":  "67.45",
+        "Kecerdasan dan Visualisasi":  "67.97",
+        "Matematika":  "68.73",
+        "Pemrograman":  "75.87",
+        "Rekayasa Perangkat Lunak":  "78.1",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0121",
+        "Jaringan":  "68.63",
+        "Kecerdasan dan Visualisasi":  "64.48",
+        "Matematika":  "73.81",
+        "Pemrograman":  "69.99",
+        "Rekayasa Perangkat Lunak":  "55.35",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0122",
+        "Jaringan":  "77.22",
+        "Kecerdasan dan Visualisasi":  "73.86",
+        "Matematika":  "79.86",
+        "Pemrograman":  "88.45",
+        "Rekayasa Perangkat Lunak":  "80.96",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0123",
+        "Jaringan":  "85.23",
+        "Kecerdasan dan Visualisasi":  "76.35",
+        "Matematika":  "79.26",
+        "Pemrograman":  "88.99",
+        "Rekayasa Perangkat Lunak":  "79.51",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0124",
+        "Jaringan":  "71.34",
+        "Kecerdasan dan Visualisasi":  "78.89",
+        "Matematika":  "77.56",
+        "Pemrograman":  "84.44",
+        "Rekayasa Perangkat Lunak":  "83.39",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0125",
+        "Jaringan":  "83.63",
+        "Kecerdasan dan Visualisasi":  "88.6",
+        "Matematika":  "88.16",
+        "Pemrograman":  "91.06",
+        "Rekayasa Perangkat Lunak":  "93.3",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0126",
+        "Jaringan":  "75.58",
+        "Kecerdasan dan Visualisasi":  "84.29",
+        "Matematika":  "71.49",
+        "Pemrograman":  "82.75",
+        "Rekayasa Perangkat Lunak":  "70.09",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0127",
+        "Jaringan":  "93.53",
+        "Kecerdasan dan Visualisasi":  "90.37",
+        "Matematika":  "95.71",
+        "Pemrograman":  "90.31",
+        "Rekayasa Perangkat Lunak":  "97.72",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0128",
+        "Jaringan":  "78.79",
+        "Kecerdasan dan Visualisasi":  "69.47",
+        "Matematika":  "78.31",
+        "Pemrograman":  "81.01",
+        "Rekayasa Perangkat Lunak":  "82.28",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0129",
+        "Jaringan":  "83.47",
+        "Kecerdasan dan Visualisasi":  "70.61",
+        "Matematika":  "76.77",
+        "Pemrograman":  "63.24",
+        "Rekayasa Perangkat Lunak":  "66.83",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0130",
+        "Jaringan":  "89.26",
+        "Kecerdasan dan Visualisasi":  "86.19",
+        "Matematika":  "84.55",
+        "Pemrograman":  "87.49",
+        "Rekayasa Perangkat Lunak":  "88.22",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0131",
+        "Jaringan":  "83.21",
+        "Kecerdasan dan Visualisasi":  "79.77",
+        "Matematika":  "77.7",
+        "Pemrograman":  "88.79",
+        "Rekayasa Perangkat Lunak":  "77.91",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0132",
+        "Jaringan":  "57.59",
+        "Kecerdasan dan Visualisasi":  "64.03",
+        "Matematika":  "58.26",
+        "Pemrograman":  "67.24",
+        "Rekayasa Perangkat Lunak":  "68.16",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0133",
+        "Jaringan":  "66.91",
+        "Kecerdasan dan Visualisasi":  "70.9",
+        "Matematika":  "75.3",
+        "Pemrograman":  "60.07",
+        "Rekayasa Perangkat Lunak":  "64.39",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0134",
+        "Jaringan":  "65.47",
+        "Kecerdasan dan Visualisasi":  "75.95",
+        "Matematika":  "66.12",
+        "Pemrograman":  "76.47",
+        "Rekayasa Perangkat Lunak":  "78.37",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0135",
+        "Jaringan":  "84.89",
+        "Kecerdasan dan Visualisasi":  "89.94",
+        "Matematika":  "71.31",
+        "Pemrograman":  "84.26",
+        "Rekayasa Perangkat Lunak":  "75.72",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0136",
+        "Jaringan":  "75.85",
+        "Kecerdasan dan Visualisasi":  "69.21",
+        "Matematika":  "79.09",
+        "Pemrograman":  "63.0",
+        "Rekayasa Perangkat Lunak":  "69.31",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0137",
+        "Jaringan":  "76.54",
+        "Kecerdasan dan Visualisasi":  "82.84",
+        "Matematika":  "80.47",
+        "Pemrograman":  "84.11",
+        "Rekayasa Perangkat Lunak":  "86.87",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0138",
+        "Jaringan":  "78.55",
+        "Kecerdasan dan Visualisasi":  "73.87",
+        "Matematika":  "85.65",
+        "Pemrograman":  "79.82",
+        "Rekayasa Perangkat Lunak":  "73.85",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0139",
+        "Jaringan":  "87.11",
+        "Kecerdasan dan Visualisasi":  "92.36",
+        "Matematika":  "88.69",
+        "Pemrograman":  "93.2",
+        "Rekayasa Perangkat Lunak":  "93.78",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0140",
+        "Jaringan":  "72.52",
+        "Kecerdasan dan Visualisasi":  "76.03",
+        "Matematika":  "77.83",
+        "Pemrograman":  "76.41",
+        "Rekayasa Perangkat Lunak":  "69.63",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0141",
+        "Jaringan":  "79.23",
+        "Kecerdasan dan Visualisasi":  "88.9",
+        "Matematika":  "78.53",
+        "Pemrograman":  "79.99",
+        "Rekayasa Perangkat Lunak":  "80.38",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0142",
+        "Jaringan":  "71.28",
+        "Kecerdasan dan Visualisasi":  "69.07",
+        "Matematika":  "71.78",
+        "Pemrograman":  "70.74",
+        "Rekayasa Perangkat Lunak":  "76.55",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0143",
+        "Jaringan":  "81.55",
+        "Kecerdasan dan Visualisasi":  "76.43",
+        "Matematika":  "83.54",
+        "Pemrograman":  "75.34",
+        "Rekayasa Perangkat Lunak":  "76.43",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0144",
+        "Jaringan":  "61.17",
+        "Kecerdasan dan Visualisasi":  "67.09",
+        "Matematika":  "58.93",
+        "Pemrograman":  "61.37",
+        "Rekayasa Perangkat Lunak":  "67.3",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0145",
+        "Jaringan":  "78.25",
+        "Kecerdasan dan Visualisasi":  "80.72",
+        "Matematika":  "73.21",
+        "Pemrograman":  "73.71",
+        "Rekayasa Perangkat Lunak":  "74.59",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0146",
+        "Jaringan":  "76.99",
+        "Kecerdasan dan Visualisasi":  "82.1",
+        "Matematika":  "77.25",
+        "Pemrograman":  "73.19",
+        "Rekayasa Perangkat Lunak":  "79.39",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0147",
+        "Jaringan":  "71.0",
+        "Kecerdasan dan Visualisasi":  "70.74",
+        "Matematika":  "78.89",
+        "Pemrograman":  "68.48",
+        "Rekayasa Perangkat Lunak":  "82.52",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0148",
+        "Jaringan":  "77.74",
+        "Kecerdasan dan Visualisasi":  "84.06",
+        "Matematika":  "93.17",
+        "Pemrograman":  "83.84",
+        "Rekayasa Perangkat Lunak":  "82.83",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0149",
+        "Jaringan":  "80.86",
+        "Kecerdasan dan Visualisasi":  "82.85",
+        "Matematika":  "74.74",
+        "Pemrograman":  "79.27",
+        "Rekayasa Perangkat Lunak":  "74.81",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0150",
+        "Jaringan":  "68.55",
+        "Kecerdasan dan Visualisasi":  "70.36",
+        "Matematika":  "76.22",
+        "Pemrograman":  "71.32",
+        "Rekayasa Perangkat Lunak":  "76.68",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0151",
+        "Jaringan":  "83.97",
+        "Kecerdasan dan Visualisasi":  "78.04",
+        "Matematika":  "74.86",
+        "Pemrograman":  "72.96",
+        "Rekayasa Perangkat Lunak":  "72.99",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0152",
+        "Jaringan":  "82.47",
+        "Kecerdasan dan Visualisasi":  "91.38",
+        "Matematika":  "85.2",
+        "Pemrograman":  "82.54",
+        "Rekayasa Perangkat Lunak":  "88.28",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0153",
+        "Jaringan":  "74.42",
+        "Kecerdasan dan Visualisasi":  "77.12",
+        "Matematika":  "66.69",
+        "Pemrograman":  "67.22",
+        "Rekayasa Perangkat Lunak":  "71.45",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0154",
+        "Jaringan":  "71.45",
+        "Kecerdasan dan Visualisasi":  "82.73",
+        "Matematika":  "85.35",
+        "Pemrograman":  "82.44",
+        "Rekayasa Perangkat Lunak":  "87.42",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0155",
+        "Jaringan":  "64.37",
+        "Kecerdasan dan Visualisasi":  "72.82",
+        "Matematika":  "69.38",
+        "Pemrograman":  "72.68",
+        "Rekayasa Perangkat Lunak":  "69.27",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0156",
+        "Jaringan":  "75.43",
+        "Kecerdasan dan Visualisasi":  "81.39",
+        "Matematika":  "79.6",
+        "Pemrograman":  "90.39",
+        "Rekayasa Perangkat Lunak":  "78.91",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0157",
+        "Jaringan":  "79.75",
+        "Kecerdasan dan Visualisasi":  "87.45",
+        "Matematika":  "82.21",
+        "Pemrograman":  "93.75",
+        "Rekayasa Perangkat Lunak":  "77.56",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0158",
+        "Jaringan":  "73.64",
+        "Kecerdasan dan Visualisasi":  "82.69",
+        "Matematika":  "69.24",
+        "Pemrograman":  "81.73",
+        "Rekayasa Perangkat Lunak":  "88.7",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0159",
+        "Jaringan":  "72.11",
+        "Kecerdasan dan Visualisasi":  "79.09",
+        "Matematika":  "76.67",
+        "Pemrograman":  "82.78",
+        "Rekayasa Perangkat Lunak":  "76.04",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0160",
+        "Jaringan":  "87.16",
+        "Kecerdasan dan Visualisasi":  "76.13",
+        "Matematika":  "75.29",
+        "Pemrograman":  "74.44",
+        "Rekayasa Perangkat Lunak":  "79.92",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0161",
+        "Jaringan":  "58.38",
+        "Kecerdasan dan Visualisasi":  "56.34",
+        "Matematika":  "62.76",
+        "Pemrograman":  "68.16",
+        "Rekayasa Perangkat Lunak":  "71.1",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0162",
+        "Jaringan":  "75.58",
+        "Kecerdasan dan Visualisasi":  "75.21",
+        "Matematika":  "73.52",
+        "Pemrograman":  "77.95",
+        "Rekayasa Perangkat Lunak":  "69.0",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0163",
+        "Jaringan":  "83.91",
+        "Kecerdasan dan Visualisasi":  "75.51",
+        "Matematika":  "76.14",
+        "Pemrograman":  "78.57",
+        "Rekayasa Perangkat Lunak":  "80.06",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0164",
+        "Jaringan":  "83.91",
+        "Kecerdasan dan Visualisasi":  "83.91",
+        "Matematika":  "71.76",
+        "Pemrograman":  "93.21",
+        "Rekayasa Perangkat Lunak":  "82.32",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0165",
+        "Jaringan":  "71.58",
+        "Kecerdasan dan Visualisasi":  "77.63",
+        "Matematika":  "66.55",
+        "Pemrograman":  "67.71",
+        "Rekayasa Perangkat Lunak":  "79.46",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0166",
+        "Jaringan":  "68.82",
+        "Kecerdasan dan Visualisasi":  "73.24",
+        "Matematika":  "66.29",
+        "Pemrograman":  "69.41",
+        "Rekayasa Perangkat Lunak":  "79.56",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0167",
+        "Jaringan":  "74.6",
+        "Kecerdasan dan Visualisasi":  "67.51",
+        "Matematika":  "79.01",
+        "Pemrograman":  "68.11",
+        "Rekayasa Perangkat Lunak":  "65.5",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0168",
+        "Jaringan":  "77.61",
+        "Kecerdasan dan Visualisasi":  "69.53",
+        "Matematika":  "67.48",
+        "Pemrograman":  "74.41",
+        "Rekayasa Perangkat Lunak":  "63.97",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0169",
+        "Jaringan":  "89.72",
+        "Kecerdasan dan Visualisasi":  "78.81",
+        "Matematika":  "94.07",
+        "Pemrograman":  "80.15",
+        "Rekayasa Perangkat Lunak":  "85.88",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0170",
+        "Jaringan":  "75.13",
+        "Kecerdasan dan Visualisasi":  "83.69",
+        "Matematika":  "77.87",
+        "Pemrograman":  "88.91",
+        "Rekayasa Perangkat Lunak":  "80.04",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0171",
+        "Jaringan":  "87.6",
+        "Kecerdasan dan Visualisasi":  "82.82",
+        "Matematika":  "73.54",
+        "Pemrograman":  "75.7",
+        "Rekayasa Perangkat Lunak":  "72.77",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0172",
+        "Jaringan":  "83.29",
+        "Kecerdasan dan Visualisasi":  "85.95",
+        "Matematika":  "81.92",
+        "Pemrograman":  "84.98",
+        "Rekayasa Perangkat Lunak":  "88.33",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0173",
+        "Jaringan":  "66.9",
+        "Kecerdasan dan Visualisasi":  "70.56",
+        "Matematika":  "67.5",
+        "Pemrograman":  "68.03",
+        "Rekayasa Perangkat Lunak":  "78.09",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0174",
+        "Jaringan":  "71.83",
+        "Kecerdasan dan Visualisasi":  "72.7",
+        "Matematika":  "61.04",
+        "Pemrograman":  "70.81",
+        "Rekayasa Perangkat Lunak":  "70.29",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0175",
+        "Jaringan":  "69.36",
+        "Kecerdasan dan Visualisasi":  "68.22",
+        "Matematika":  "71.47",
+        "Pemrograman":  "78.85",
+        "Rekayasa Perangkat Lunak":  "74.35",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0176",
+        "Jaringan":  "71.9",
+        "Kecerdasan dan Visualisasi":  "91.73",
+        "Matematika":  "83.73",
+        "Pemrograman":  "82.35",
+        "Rekayasa Perangkat Lunak":  "73.99",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0177",
+        "Jaringan":  "77.86",
+        "Kecerdasan dan Visualisasi":  "74.72",
+        "Matematika":  "79.9",
+        "Pemrograman":  "76.33",
+        "Rekayasa Perangkat Lunak":  "79.04",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0178",
+        "Jaringan":  "83.31",
+        "Kecerdasan dan Visualisasi":  "89.12",
+        "Matematika":  "80.05",
+        "Pemrograman":  "79.79",
+        "Rekayasa Perangkat Lunak":  "75.94",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0179",
+        "Jaringan":  "64.98",
+        "Kecerdasan dan Visualisasi":  "83.59",
+        "Matematika":  "74.5",
+        "Pemrograman":  "69.82",
+        "Rekayasa Perangkat Lunak":  "80.42",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0180",
+        "Jaringan":  "95.25",
+        "Kecerdasan dan Visualisasi":  "87.35",
+        "Matematika":  "81.22",
+        "Pemrograman":  "96.47",
+        "Rekayasa Perangkat Lunak":  "97.12",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0181",
+        "Jaringan":  "61.06",
+        "Kecerdasan dan Visualisasi":  "63.31",
+        "Matematika":  "70.36",
+        "Pemrograman":  "77.29",
+        "Rekayasa Perangkat Lunak":  "65.34",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0182",
+        "Jaringan":  "89.24",
+        "Kecerdasan dan Visualisasi":  "77.8",
+        "Matematika":  "61.89",
+        "Pemrograman":  "76.27",
+        "Rekayasa Perangkat Lunak":  "76.61",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0183",
+        "Jaringan":  "68.75",
+        "Kecerdasan dan Visualisasi":  "76.22",
+        "Matematika":  "75.77",
+        "Pemrograman":  "70.98",
+        "Rekayasa Perangkat Lunak":  "69.63",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0184",
+        "Jaringan":  "66.02",
+        "Kecerdasan dan Visualisasi":  "60.44",
+        "Matematika":  "74.25",
+        "Pemrograman":  "77.11",
+        "Rekayasa Perangkat Lunak":  "65.92",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0185",
+        "Jaringan":  "95.42",
+        "Kecerdasan dan Visualisasi":  "88.82",
+        "Matematika":  "87.38",
+        "Pemrograman":  "96.24",
+        "Rekayasa Perangkat Lunak":  "94.93",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0186",
+        "Jaringan":  "69.45",
+        "Kecerdasan dan Visualisasi":  "74.82",
+        "Matematika":  "73.71",
+        "Pemrograman":  "56.69",
+        "Rekayasa Perangkat Lunak":  "62.31",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0187",
+        "Jaringan":  "42.87",
+        "Kecerdasan dan Visualisasi":  "50.72",
+        "Matematika":  "58.82",
+        "Pemrograman":  "51.94",
+        "Rekayasa Perangkat Lunak":  "51.43",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0188",
+        "Jaringan":  "77.07",
+        "Kecerdasan dan Visualisasi":  "77.36",
+        "Matematika":  "87.9",
+        "Pemrograman":  "85.81",
+        "Rekayasa Perangkat Lunak":  "71.64",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0189",
+        "Jaringan":  "81.2",
+        "Kecerdasan dan Visualisasi":  "85.84",
+        "Matematika":  "94.03",
+        "Pemrograman":  "79.98",
+        "Rekayasa Perangkat Lunak":  "89.19",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0190",
+        "Jaringan":  "58.02",
+        "Kecerdasan dan Visualisasi":  "70.47",
+        "Matematika":  "76.93",
+        "Pemrograman":  "70.69",
+        "Rekayasa Perangkat Lunak":  "77.62",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0191",
+        "Jaringan":  "73.4",
+        "Kecerdasan dan Visualisasi":  "71.78",
+        "Matematika":  "71.54",
+        "Pemrograman":  "70.71",
+        "Rekayasa Perangkat Lunak":  "73.44",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0192",
+        "Jaringan":  "73.96",
+        "Kecerdasan dan Visualisasi":  "73.77",
+        "Matematika":  "69.03",
+        "Pemrograman":  "64.56",
+        "Rekayasa Perangkat Lunak":  "68.97",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0193",
+        "Jaringan":  "74.15",
+        "Kecerdasan dan Visualisasi":  "76.37",
+        "Matematika":  "76.42",
+        "Pemrograman":  "85.2",
+        "Rekayasa Perangkat Lunak":  "82.8",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0194",
+        "Jaringan":  "75.49",
+        "Kecerdasan dan Visualisasi":  "78.64",
+        "Matematika":  "77.93",
+        "Pemrograman":  "67.72",
+        "Rekayasa Perangkat Lunak":  "68.92",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0195",
+        "Jaringan":  "88.86",
+        "Kecerdasan dan Visualisasi":  "91.75",
+        "Matematika":  "77.89",
+        "Pemrograman":  "88.91",
+        "Rekayasa Perangkat Lunak":  "84.62",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0196",
+        "Jaringan":  "66.28",
+        "Kecerdasan dan Visualisasi":  "73.38",
+        "Matematika":  "64.17",
+        "Pemrograman":  "78.23",
+        "Rekayasa Perangkat Lunak":  "69.95",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0197",
+        "Jaringan":  "90.03",
+        "Kecerdasan dan Visualisasi":  "80.99",
+        "Matematika":  "85.13",
+        "Pemrograman":  "82.32",
+        "Rekayasa Perangkat Lunak":  "74.84",
+        "cluster":  "0"
+    },
+    {
+        "id_mahasiswa":  "M0198",
+        "Jaringan":  "61.46",
+        "Kecerdasan dan Visualisasi":  "84.05",
+        "Matematika":  "73.29",
+        "Pemrograman":  "68.18",
+        "Rekayasa Perangkat Lunak":  "70.42",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0199",
+        "Jaringan":  "67.79",
+        "Kecerdasan dan Visualisasi":  "77.29",
+        "Matematika":  "61.51",
+        "Pemrograman":  "57.49",
+        "Rekayasa Perangkat Lunak":  "66.76",
+        "cluster":  "1"
+    },
+    {
+        "id_mahasiswa":  "M0200",
+        "Jaringan":  "83.75",
+        "Kecerdasan dan Visualisasi":  "65.38",
+        "Matematika":  "78.14",
+        "Pemrograman":  "81.12",
+        "Rekayasa Perangkat Lunak":  "86.92",
+        "cluster":  "0"
+    }
+]

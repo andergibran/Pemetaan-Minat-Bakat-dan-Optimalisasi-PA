@@ -109,3 +109,107 @@
   font-size: 16px;
   margin-bottom: 12px;
 }
+
+.dropdown {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-right: 16px;
+  margin-bottom: 12px;
+}
+
+.dropdown-label {
+  font-size: 12px;
+  color: var(--warna-teks-redup);
+}
+
+.dropdown select {
+  padding: 8px 10px;
+  border: 1px solid var(--warna-garis);
+  border-radius: 8px;
+  background: var(--warna-kartu);
+  color: var(--warna-teks);
+  font-size: 14px;
+}
+
+.tooltip-kustom {
+  background: #ffffff;
+  border: 1px solid var(--warna-garis);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.daftar-klaster {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.baris-klaster {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.titik-warna {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.baris-klaster-nama {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.baris-klaster-ket {
+  font-size: 13px;
+  color: var(--warna-teks-redup);
+}
+
+.catatan {
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--warna-teks-redup);
+}
+
+.sub-judul {
+  font-size: 14px;
+  margin: 20px 0 8px;
+}
+
+.tabel-bungkus {
+  overflow-x: auto;
+}
+
+.tabel {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabel th,
+.tabel td {
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--warna-garis);
+}
+
+.tabel th {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warna-teks-redup);
+}
+
+.selisih-naik {
+  color: #059669;
+  font-size: 12px;
+}
+
+.selisih-turun {
+  color: #dc2626;
+  font-size: 12px;
+}
