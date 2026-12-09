@@ -80,6 +80,10 @@ def bangun(cfg, data, riwayat, ta_dosen, tmp_path):
 
         # --- mata kuliah ---
         mk2 = mk.assign(id_rumpun=mk["rumpun_kompetensi"].map(id_rumpun))
+        tak_cocok = mk2[mk2["rumpun_kompetensi"].notna() & mk2["id_rumpun"].isna()]
+        if len(tak_cocok):
+            raise RuntimeError("nama rumpun di mata_kuliah tidak ada di tabel rumpun_kompetensi (schema.sql): "
+                               f"{sorted(tak_cocok['rumpun_kompetensi'].unique())}; yang ada: {sorted(id_rumpun)}")
         _insert(con, "mata_kuliah", mk2, ["kode_mk", "nama_mk", "sks", "semester_kurikulum", "id_rumpun",
                                           "jenis_mk", "peminatan_mk", "sumber_referensi"])
         jumlah["mata_kuliah"] = len(mk2)

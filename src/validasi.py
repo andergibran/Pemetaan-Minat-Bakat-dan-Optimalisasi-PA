@@ -52,8 +52,8 @@ DOMAIN = {
 # --- Kolom yang tidak boleh kosong (NOT NULL di schema.sql) ---
 NOT_NULL = {
     "mahasiswa": ["id_mahasiswa", "angkatan", "status_mahasiswa"],
-    "alumni": ["id_mahasiswa", "tahun_lulus", "lama_studi_semester"],
-    "dosen": ["id_dosen", "nama_alias", "kelompok_keahlian", "kapasitas_pa"],
+    "alumni": ["id_mahasiswa"],                       # tahun_lulus & lama_studi boleh NULL (lihat schema.sql)
+    "dosen": ["id_dosen", "nama_alias", "kapasitas_pa"],   # kelompok_keahlian boleh NULL
     "mata_kuliah": ["kode_mk", "nama_mk", "sks", "semester_kurikulum", "jenis_mk"],
     "nilai": ["id_nilai", "id_mahasiswa", "kode_mk", "semester", "nilai_angka"],
     "arsip_ta_2026": ["id_mahasiswa", "judul"],
@@ -224,12 +224,8 @@ def cek_nilai(d, cfg, log, extras):
         if len(tanpa):
             log.add("WARNING", "Nilai", "MK tanpa rumpun_kompetensi (tidak ikut profil Modul A)",
                     "mata_kuliah.rumpun_kompetensi", len(tanpa), tanpa["nama_mk"])
-        rumpun_ok = set(d["mata_kuliah"]["rumpun_kompetensi"].dropna().unique())
-        baku = {"Pemrograman", "Matematika", "Jaringan", "Rekayasa Perangkat Lunak", "Kecerdasan dan Visualisasi"}
-        asing = sorted(rumpun_ok - baku)
-        if asing:
-            log.add("ERROR", "Domain nilai", "nama rumpun tidak dikenal (harus salah satu dari 5 rumpun di schema.sql)",
-                    "mata_kuliah.rumpun_kompetensi", len(asing), asing)
+        rumpun_ok = sorted(set(d["mata_kuliah"]["rumpun_kompetensi"].dropna().unique()))
+        log.add("INFO", "Nilai", f"rumpun yang dipakai MK: {rumpun_ok} (harus sama dengan isi tabel rumpun_kompetensi di schema.sql)")
     # nilai huruf di file sumber vs nilai angka
     ex = extras.get("nilai")
     if ex is not None and "nilai_huruf" in ex.columns:

@@ -1,47 +1,26 @@
-# =====================================================================
-# column_map.yaml — Pemetaan kolom SUMBER (file mentah) -> kolom STANDAR (database)
-# Topik 3 | Kelompok 7
-#
-# CARA PAKAI
-#   Format tiap kolom:   nama_standar: "nama_kolom_di_file_sumber"
-#   Saat data asli tiba dan nama kolomnya berbeda, UBAH HANYA sisi kanan
-#   (nama di file sumber). Kode di src/ tidak perlu diubah.
-#   Contoh: id_mahasiswa: "NIM"  ->  id_mahasiswa: "NPM"
-#
-# Kolom bertanda  required: true  harus ada; src/validasi.py akan melapor bila hilang.
-# =====================================================================
+# column_map.yaml - versi DATA ASLI (konversi dilakukan src/konversi_asli.py)
+# Perubahan dari versi dummy: hanya 1 sumber TA (data_ta_2024_2026.xlsx), kolom yang
+# tidak ada di data asli (ipk, keahlian dosen) tidak lagi wajib, rumpun = KCV/KBJ/RPL.
 
-# ---------------------------------------------------------------------
-# 1. Lokasi file
-# ---------------------------------------------------------------------
 paths:
   raw_dir: "data/raw"
   processed_dir: "data/processed"
   db_path: "db/akademik.db"
   schema_path: "db/schema.sql"
-  # true = file dicari juga di subfolder (mis. data/raw/dataset/, data/raw/riwayat TA/),
-  # jadi TIDAK wajib memindahkan file ke data/raw/ secara manual.
   search_subfolders: true
 
 csv_options:
-  encoding: "utf-8-sig"     # file dummy memakai UTF-8 BOM
+  encoding: "utf-8-sig"
   delimiter: ","
 
-# ---------------------------------------------------------------------
-# 2. Aturan pembersihan umum (dipakai src/cleaning.py)
-# ---------------------------------------------------------------------
 cleaning:
-  strip_whitespace: true            # buang spasi di awal/akhir semua teks
-  collapse_inner_spaces: true       # "Dosen   001" -> "Dosen 001"
-  id_uppercase: true                # "a0001" -> "A0001"
-
-  # Teks yang dianggap KOSONG (diubah jadi NULL)
+  strip_whitespace: true
+  collapse_inner_spaces: true
+  id_uppercase: true
   null_tokens: ["", "-", "--", "NULL", "null", "NaN", "nan", "N/A", "n/a", "Abstrak belum tersedia"]
-
-  # Nilai teks -> nilai standar (per kolom standar)
   value_maps:
     peminatan:
-      "Belum Memilih": null         # NULL di database = belum memilih peminatan
+      "Belum Memilih": null
       "belum memilih": null
       "kcv": "KCV"
       "kbj": "KBJ"
@@ -51,45 +30,28 @@ cleaning:
       "Perempuan": "P"
       "LK": "L"
       "PR": "P"
-
-  # Konversi nilai angka -> huruf (ASUMSI, bukan aturan resmi). Dipakai di view v_nilai
-  # dan untuk memvalidasi bila file sumber membawa nilai_huruf.
-  grade_thresholds:
-    A: 80
-    B: 70
-    C: 60
-    D: 50
-    E: 0
-
-  # Batas kewajaran (dicek src/validasi.py, tidak mengubah data)
+  grade_thresholds: {A: 80, B: 70, C: 60, D: 50, E: 0}
   ranges:
     nilai_angka: [0, 100]
     ip: [0.0, 4.0]
     ipk: [0.0, 4.0]
     lama_studi_semester: [1, 20]
-
-  # Batas "tepat waktu"
   lulus_tepat_waktu_maks_semester: 8
 
-# ---------------------------------------------------------------------
-# 3. Sumber standar (CSV)
-# ---------------------------------------------------------------------
 sources:
-
-  # -------- mahasiswa.csv : 520 baris = 200 aktif + 320 alumni --------
   mahasiswa:
     file: "mahasiswa.csv"
     type: "csv"
-    split_by: "status_mahasiswa"            # 'Aktif' -> mahasiswa_aktif, 'Lulus' -> alumni
+    split_by: "status_mahasiswa"
     columns:
       id_mahasiswa:                 {source: "id_mahasiswa", required: true}
       angkatan:                     {source: "angkatan", required: true}
       jenis_kelamin:                {source: "jenis_kelamin"}
-      asal_daerah:                  {source: "asal_daerah"}            # -> tabel daerah
-      jalur_masuk:                  {source: "jalur_masuk"}            # kosong utk alumni
-      semester_aktif:               {source: "semester_aktif"}         # dipakai utk aktif saja
+      asal_daerah:                  {source: "asal_daerah"}
+      jalur_masuk:                  {source: "jalur_masuk"}
+      semester_aktif:               {source: "semester_aktif"}
       peminatan:                    {source: "peminatan"}
-      id_dosen_pa:                  {source: "id_dosen_pa"}            # kosong utk alumni
+      id_dosen_pa:                  {source: "id_dosen_pa"}
       status_mahasiswa:             {source: "status_mahasiswa", required: true}
       jumlah_prestasi_akademik:     {source: "jumlah_prestasi_akademik"}
       jumlah_prestasi_non_akademik: {source: "jumlah_prestasi_non_akademik"}
@@ -97,43 +59,34 @@ sources:
       jumlah_sks_diambil_sem1_4:    {source: "jumlah_sks_diambil_sem1_4"}
       ip_semester_4:                {source: "ip_semester_4"}
       ip_kumulatif_sem1_4:          {source: "ip_kumulatif_sem1_4"}
-      status_risiko:                {source: "status_risiko"}          # kosong utk alumni
+      status_risiko:                {source: "status_risiko"}
       sumber_data:                  {source: "sumber_data"}
-    drop_columns:                    # tidak dimuat ke tabel mahasiswa (duplikat / diambil dari alumni)
-      - "ipk_akhir"                  # sama persis dengan alumni.ipk -> disimpan di tabel alumni
+    drop_columns: ["ipk_akhir"]
 
-  # -------- alumni.csv : 320 baris --------
   alumni:
     file: "alumni.csv"
     type: "csv"
     columns:
       id_mahasiswa:        {source: "id_mahasiswa", required: true}
-      tahun_lulus:         {source: "tahun_lulus", required: true}
-      lama_studi_semester: {source: "lama_studi_semester", required: true}
-      ipk_akhir:           {source: "ipk", required: true}          # nama beda: ipk -> ipk_akhir
-      status_tracer:       {source: "status"}                       # nama beda: status -> status_tracer
+      tahun_lulus:         {source: "tahun_lulus"}
+      lama_studi_semester: {source: "lama_studi_semester"}
+      ipk_akhir:           {source: "ipk"}             # tidak ada di data asli -> kosong
+      status_tracer:       {source: "status"}
       kesesuaian_bidang:   {source: "kesesuaian_bidang"}
-    drop_columns:
-      - "angkatan"              # sudah ada di mahasiswa
-      - "peminatan"             # sudah ada di mahasiswa
-      - "kabupaten_asal"        # sudah ada di mahasiswa (asal_daerah)
-      - "lulus_tepat_waktu"     # turunan: lama_studi_semester <= 8 (lihat v_alumni_lengkap)
-      - "sumber_data"
+    drop_columns: ["angkatan", "peminatan", "kabupaten_asal", "lulus_tepat_waktu", "sumber_data"]
 
-  # -------- dosen.csv : 21 baris --------
   dosen:
     file: "dosen.csv"
     type: "csv"
     columns:
       id_dosen:           {source: "id_dosen", required: true}
       nama_alias:         {source: "nama_alias", required: true}
-      kelompok_keahlian:  {source: "kelompok_keahlian", required: true}
+      kelompok_keahlian:  {source: "kelompok_keahlian"}
       jabatan_fungsional: {source: "jabatan_fungsional"}
       jabatan_struktural: {source: "jabatan_struktural"}
       kapasitas_pa:       {source: "kapasitas_pa", required: true}
       sumber_data:        {source: "sumber_data"}
 
-  # -------- mata_kuliah.csv : 42 baris --------
   mata_kuliah:
     file: "mata_kuliah.csv"
     type: "csv"
@@ -142,12 +95,11 @@ sources:
       nama_mk:            {source: "nama_mk", required: true}
       sks:                {source: "sks", required: true}
       semester_kurikulum: {source: "semester_kurikulum", required: true}
-      rumpun_kompetensi:  {source: "rumpun_kompetensi"}     # -> id_rumpun; kosong = tidak masuk rumpun
+      rumpun_kompetensi:  {source: "rumpun_kompetensi"}
       jenis_mk:           {source: "jenis_mk", required: true}
       peminatan_mk:       {source: "peminatan_mk"}
       sumber_referensi:   {source: "sumber_referensi"}
 
-  # -------- nilai_mahasiswa.csv : 16.120 baris --------
   nilai:
     file: "nilai_mahasiswa.csv"
     type: "csv"
@@ -159,63 +111,19 @@ sources:
       periode_akademik: {source: "periode_akademik"}
       kelas:            {source: "kelas"}
       nilai_angka:      {source: "nilai_angka", required: true}
-    drop_columns:
-      - "nilai_huruf"        # turunan dari nilai_angka -> view v_nilai
-      - "sumber_data"
+    drop_columns: ["nilai_huruf", "sumber_data"]
 
-# ---------------------------------------------------------------------
-# 4. Tiga sumber Riwayat TA (Excel/CSV) -> digabung jadi riwayat_ta + ta_dosen
-#    Kunci penggabungan: NIM -> id_mahasiswa
-# ---------------------------------------------------------------------
 ta_sources:
-
-  # Sumber utama (paling lengkap: 320 NIM). Tidak punya tanggal ujian maupun penguji.
-  arsip_ta_2026:
-    file: "arsip_ta_2026.csv"
-    type: "csv"
-    priority: 1                         # prioritas terendah untuk kolom yang bentrok
-    columns:
-      id_mahasiswa:   {source: "NIM", required: true}
-      angkatan:       {source: "Angkatan"}        # hanya untuk cek silang dengan tabel mahasiswa
-      judul:          {source: "Judul", required: true}
-      kata_kunci:     {source: "Kata Kunci"}
-      abstrak:        {source: "Abstrak"}
-      pembimbing_1:   {source: "Pembimbing 1"}
-      pembimbing_2:   {source: "Pembimbing 2"}
-      tanggal_input:  {source: "Tanggal Input"}
-    drop_columns: ["No", "Penulis", "Program Studi"]    # Penulis = nama (data pribadi), tidak dimuat
-    date_formats:
-      tanggal_input: "%d/%m/%Y %H.%M"                   # contoh: 01/10/2026 04.47
-
-  # Excel per sheet; NAMA SHEET = ANGKATAN (2020, 2021, 2022). Sheet kosong dilewati.
-  daftar_ta_2020_2022:
-    file: "daftar_ta_2020_2022.xlsx"
-    type: "excel"
-    priority: 2
-    sheets: "all"                       # baca semua sheet lalu gabung
-    sheet_name_as: "angkatan_sheet"     # nama sheet disimpan sebagai kolom bantu
-    skip_empty_sheets: true
-    columns:
-      id_mahasiswa:               {source: "NIM", required: true}
-      status_aktif_administratif: {source: "STATUS AKTIF"}   # Aktif / Tidak Aktif (historis)
-      status_ta:                  {source: "STATUS UJIAN"}
-      tanggal_ujian:              {source: "TANGGAL UJIAN"}
-      keterangan:                 {source: "KETERANGAN"}
-    drop_columns: ["NO", "NAMA MAHASISWA", "NO. HANDPHONE"]  # data pribadi, tidak dimuat
-    date_formats:
-      tanggal_ujian: "%Y-%m-%d"
-
-  # Satu sheet 'Data TA'. Pembimbing & penguji digabung dalam satu sel, dipisah baris baru.
   data_ta_2024_2026:
     file: "data_ta_2024_2026.xlsx"
     type: "excel"
-    priority: 3                         # prioritas tertinggi untuk kolom yang bentrok
+    priority: 3
     sheets: ["Data TA"]
     columns:
       id_mahasiswa:  {source: "NIM", required: true}
       judul:         {source: "JUDUL"}
-      pembimbing:    {source: "PEMBIMBING"}      # "Dosen 018\nDosen 001"  -> P1, P2
-      penguji:       {source: "PENGUJI"}         # "Dosen 008\nDosen 005\nDosen 020" -> Penguji 1..3
+      pembimbing:    {source: "PEMBIMBING"}
+      penguji:       {source: "PENGUJI"}
       status_ta:     {source: "STATUS"}
       tanggal_ujian: {source: "TANGGAL UJIAN"}
     drop_columns: ["NO", "NAMA"]
@@ -224,37 +132,27 @@ ta_sources:
     multi_value_split:
       pembimbing:
         separator: "\n"
-        roles: ["Pembimbing 1", "Pembimbing 2"]            # urutan = peran
+        roles: ["Pembimbing 1", "Pembimbing 2"]
       penguji:
         separator: "\n"
         roles: ["Penguji 1", "Penguji 2", "Penguji 3"]
 
-
-# Aturan penggabungan antar-sumber TA (di luar ta_sources supaya mudah diiterasi)
 ta_merge_rules:
   key: "id_mahasiswa"
-  how: "outer"                                  # NIM yang hanya ada di satu sumber tetap dipertahankan
-  prefer_non_null: true                         # ambil nilai terisi bila sumber lain kosong
-  on_conflict: "highest_priority"               # bila dua sumber beda isi, ambil priority terbesar
+  how: "outer"
+  prefer_non_null: true
+  on_conflict: "highest_priority"
   log_conflicts_to: "data/processed/log_konflik_ta.csv"
-  # Hasil cek pada dummy: 114 NIM di daftar_ta_2020_2022 SEMUA ada di data_ta_2024_2026,
-  # dan tanggal/status-nya sama persis (0 konflik). Data asli kemungkinan lebih berantakan.
 
-# ---------------------------------------------------------------------
-# 5. Pemetaan nama dosen (teks) -> id_dosen, dipakai saat memecah pembimbing/penguji
-# ---------------------------------------------------------------------
 dosen_lookup:
-  match_on: "nama_alias"              # "Dosen 018" -> D018 (mencocokkan ke dosen.nama_alias)
+  match_on: "nama_alias"
   case_insensitive: true
   collapse_spaces: true
-  on_not_found: "log_and_skip"        # nama tak dikenal dicatat ke log, bukan menghentikan program
+  on_not_found: "log_and_skip"
   log_to: "data/processed/log_dosen_tidak_dikenal.csv"
 
-# ---------------------------------------------------------------------
-# 6. Daftar uji kualitas (dipakai src/validasi.py)
-# ---------------------------------------------------------------------
 validation:
-  foreign_keys:                       # [tabel.kolom, tabel_induk.kolom]
+  foreign_keys:
     - ["nilai.id_mahasiswa", "mahasiswa.id_mahasiswa"]
     - ["nilai.kode_mk", "mata_kuliah.kode_mk"]
     - ["mahasiswa_aktif.id_dosen_pa", "dosen.id_dosen"]
