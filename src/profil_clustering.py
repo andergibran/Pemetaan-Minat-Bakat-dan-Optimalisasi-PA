@@ -1,319 +1,907 @@
 
+# ================================================================
+# PEMETAAN PROFIL KOMPETENSI DAN MINAT BAKAT MAHASISWA
+# MODUL A: PROFIL KOMPETENSI
+# MODUL B: PEMETAAN MINAT DAN BAKAT
+# ================================================================
+
 import sqlite3
-import pandas as pd
 from pathlib import Path
 
-# Lokasi database
-ROOT = Path(__file__).resolve().parents[1]
-DB_PATH = ROOT / "db" / "akademik_dummy.db"
-
-# Membaca database (read-only)
-conn = sqlite3.connect(
-    f"file:{DB_PATH.as_posix()}?mode=ro",
-    uri=True
-)
-
-# Mengambil data profil kompetensi
-query = """
-SELECT
-    id_mahasiswa,
-    nama_rumpun,
-    rata_nilai,
-    jumlah_mk
-FROM v_profil_rumpun_sem1_4
-ORDER BY id_mahasiswa, nama_rumpun;
-"""
-
-df = pd.read_sql_query(query, conn)
-
-conn.close()
-
-# Menampilkan hasil
-print("UKURAN DATA:", df.shape)
-
-print("\n5 DATA PERTAMA:")
-print(df.head())
-
-print("\nJUMLAH MAHASISWA:")
-print(df["id_mahasiswa"].nunique())
-
-print("\nDAFTAR RUMPUN KOMPETENSI:")
-print(df["nama_rumpun"].unique())
-
-print("\nJUMLAH DATA KOSONG:")
-print(df.isnull().sum())
-
-# Mengubah data menjadi satu baris per mahasiswa
-df_profil = df.pivot(
-    index="id_mahasiswa",
-    columns="nama_rumpun",
-    values="rata_nilai"
-).reset_index()
-
-print("\nBENTUK PROFIL MAHASISWA:")
-print("Ukuran data:", df_profil.shape)
-
-print("\n5 PROFIL MAHASISWA PERTAMA:")
-print(df_profil.head())
-
-print("\nJUMLAH DATA KOSONG:")
-print(df_profil.isnull().sum())
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
 
 from sklearn.preprocessing import StandardScaler
-
-# Memisahkan ID mahasiswa dan nilai kompetensi
-X = df_profil.drop(columns=["id_mahasiswa"])
-
-# Standardisasi data
-scaler = StandardScaler()
-X_scaled = scaler.fit_transform(X)
-
-print("\nUKURAN DATA SETELAH STANDARDISASI:")
-print(X_scaled.shape)
-
-print("\n5 DATA HASIL STANDARDISASI:")
-print(pd.DataFrame(
-    X_scaled,
-    columns=X.columns
-).head())
-
 from sklearn.cluster import KMeans
-from sklearn.metrics import silhouette_score
-import matplotlib.pyplot as plt
+from sklearn.metrics import (
+    silhouette_score,
+    adjusted_rand_score,
+    normalized_mutual_info_score,
+)
 
-# Menguji jumlah cluster dari 2 sampai 10
-inertia_values = []
-silhouette_values = []
-k_values = range(2, 11)
+# ================================================================
+# 1. PENGATURAN
+# ================================================================
 
-for k in k_values:
-    kmeans = KMeans(
-        n_clusters=k,
-        random_state=42,
-        n_init=10
+BASE_DIR = Path(__file__).resolve().parent.parent
+DB_PATH = BASE_DIR / "db" / "akademik_dummy.db"
+DATA_DIR = BASE_DIR / "data"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+RUMPUN = [
+    "Pemrograman",
+    "Matematika",
+    "Jaringan",
+    "Rekayasa Perangkat Lunak",
+    "Kecerdasan dan Visualisasi",
+]
+
+K_FINAL = 3
+K_DIBANDINGKAN = [3, 5, 8]
+RANDOM_STATE = 42
+N_INIT = 20
+JUMLAH_UJI_STABILITAS = 30
+
+
+# ================================================================
+# 2. MEMBACA DATABASE
+# ================================================================
+
+def baca_database():
+
+    if not DB_PATH.exists():
+        raise FileNotFoundError(
+            f"Database tidak ditemukan: {DB_PATH}\n"
+            "Periksa nama dan lokasi database."
+        )
+
+    uri_db = f"file:{DB_PATH.as_posix()}?mode=ro"
+    conn = sqlite3.connect(uri_db, uri=True)
+
+    try:
+
+        df_profil = pd.read_sql_query(
+            """
+            SELECT
+                id_mahasiswa,
+                nama_rumpun,
+                rata_nilai,
+                jumlah_mk
+            FROM v_profil_rumpun_sem1_4
+            """,
+            conn
+        )
+
+        df_aktif = pd.read_sql_query(
+            """
+            SELECT DISTINCT id_mahasiswa
+            FROM mahasiswa_aktif
+            """,
+            conn
+        )
+
+        df_peminatan = pd.read_sql_query(
+            """
+            SELECT id_mahasiswa, peminatan
+            FROM mahasiswa
+            WHERE peminatan IS NOT NULL
+            """,
+            conn
+        )
+
+    finally:
+        conn.close()
+
+    return df_profil, df_aktif, df_peminatan
+
+
+# ================================================================
+# 3. PERSIAPAN DATA PROFIL KOMPETENSI
+# ================================================================
+
+def persiapan_data(df_profil, df_aktif):
+
+    print("\n" + "=" * 70)
+    print("PERSIAPAN DATA PROFIL KOMPETENSI")
+    print("=" * 70)
+
+    if df_profil.empty:
+        raise ValueError("View profil kompetensi tidak memiliki data.")
+
+    df_pivot = df_profil.pivot_table(
+        index="id_mahasiswa",
+        columns="nama_rumpun",
+        values="rata_nilai",
+        aggfunc="mean"
+    ).reindex(columns=RUMPUN)
+
+    daftar_aktif = df_aktif["id_mahasiswa"].dropna().unique()
+
+    df_aktif_profil = df_pivot.loc[
+        df_pivot.index.isin(daftar_aktif)
+    ].copy()
+
+    jumlah_sebelum = len(df_aktif_profil)
+
+    df_aktif_profil = df_aktif_profil.dropna(
+        subset=RUMPUN
     )
 
-    labels = kmeans.fit_predict(X_scaled)
+    jumlah_dihapus = jumlah_sebelum - len(df_aktif_profil)
 
-    inertia_values.append(kmeans.inertia_)
-    silhouette_values.append(
-        silhouette_score(X_scaled, labels)
+    if jumlah_dihapus > 0:
+        print(
+            f"{jumlah_dihapus} mahasiswa dikeluarkan "
+            "karena data rumpunnya tidak lengkap."
+        )
+
+    if df_aktif_profil.empty:
+        raise ValueError(
+            "Tidak ada mahasiswa aktif dengan lima rumpun lengkap."
+        )
+
+    print("Ukuran data profil:", df_profil.shape)
+    print("Ukuran profil mahasiswa aktif:", df_aktif_profil.shape)
+
+    print("\nContoh profil kompetensi:")
+    print(df_aktif_profil.head().round(2))
+
+    df_aktif_profil.to_csv(
+        DATA_DIR / "profil_nilai_asli_mahasiswa_aktif.csv",
+        index_label="id_mahasiswa"
     )
 
-# Menampilkan hasil evaluasi
-print("\nHASIL PENENTUAN JUMLAH CLUSTER")
+    return df_aktif_profil
 
-for k, inertia, silhouette in zip(
-    k_values, inertia_values, silhouette_values
+
+# ================================================================
+# 4. MODUL A - NORMALISASI Z-SCORE
+# ================================================================
+
+def modul_a(df_aktif_profil):
+
+    print("\n" + "=" * 70)
+    print("MODUL A - PROFIL KOMPETENSI MAHASISWA")
+    print("=" * 70)
+
+    scaler = StandardScaler()
+
+    nilai_z = scaler.fit_transform(
+        df_aktif_profil[RUMPUN]
+    )
+
+    df_zscore = pd.DataFrame(
+        nilai_z,
+        index=df_aktif_profil.index,
+        columns=RUMPUN
+    )
+
+    print("\nHASIL NORMALISASI Z-SCORE:")
+    print(df_zscore.head().round(3))
+
+    df_zscore.to_csv(
+        DATA_DIR / "hasil_zscore_profil_kompetensi.csv",
+        index_label="id_mahasiswa"
+    )
+
+    return df_zscore
+
+
+# ================================================================
+# 5. GRAFIK RADAR PROFIL MAHASISWA
+# ================================================================
+
+def tampilkan_radar(df_aktif_profil):
+
+    print("\n" + "=" * 70)
+    print("RADAR CHART PROFIL KOMPETENSI MAHASISWA")
+    print("=" * 70)
+
+    id_mahasiswa = input(
+        "Masukkan ID mahasiswa untuk radar chart "
+        "(Enter untuk melewati): "
+    ).strip()
+
+    if not id_mahasiswa:
+        print("Radar chart dilewati.")
+        return
+
+    if id_mahasiswa not in df_aktif_profil.index:
+        print("ID mahasiswa tidak ditemukan.")
+        return
+
+    nilai = df_aktif_profil.loc[
+        id_mahasiswa, RUMPUN
+    ].to_numpy(dtype=float)
+
+    sudut = np.linspace(
+        0, 2 * np.pi, len(RUMPUN), endpoint=False
+    )
+
+    sudut_plot = np.concatenate([sudut, sudut[:1]])
+    nilai_plot = np.concatenate([nilai, nilai[:1]])
+
+    fig, ax = plt.subplots(
+        figsize=(8, 7),
+        subplot_kw={"polar": True}
+    )
+
+    ax.plot(
+        sudut_plot,
+        nilai_plot,
+        marker="o",
+        linewidth=2
+    )
+
+    ax.fill(
+        sudut_plot,
+        nilai_plot,
+        alpha=0.20
+    )
+
+    ax.set_xticks(sudut)
+    ax.set_xticklabels(RUMPUN)
+    ax.set_ylim(0, 100)
+
+    ax.set_title(
+        f"Profil Kompetensi Mahasiswa {id_mahasiswa}",
+        pad=25
+    )
+
+    ax.grid(True)
+
+    plt.tight_layout()
+
+    plt.savefig(
+        DATA_DIR / f"radar_{id_mahasiswa}.png",
+        dpi=200,
+        bbox_inches="tight"
+    )
+
+    plt.show()
+    plt.close(fig)
+
+
+# ================================================================
+# 6. MODUL B - PROFIL KOMPETENSI RELATIF
+# ================================================================
+
+def bentuk_profil_relatif(df_zscore):
+
+    print("\n" + "=" * 70)
+    print("MODUL B - PEMETAAN MINAT DAN BAKAT")
+    print("=" * 70)
+
+    df_rel = df_zscore.sub(
+        df_zscore.mean(axis=1),
+        axis=0
+    )
+
+    print("\nCONTOH PROFIL KOMPETENSI RELATIF:")
+    print(df_rel.head().round(3))
+
+    df_rel.to_csv(
+        DATA_DIR / "hasil_profil_relatif.csv",
+        index_label="id_mahasiswa"
+    )
+
+    return df_rel
+
+
+# ================================================================
+# 7. EVALUASI JUMLAH CLUSTER - ELBOW DAN SILHOUETTE
+# ================================================================
+
+def evaluasi_jumlah_cluster(df_rel):
+
+    print("\n" + "=" * 70)
+    print("EVALUASI JUMLAH CLUSTER")
+    print("=" * 70)
+
+    hasil = []
+
+    for k in range(2, 11):
+
+        model = KMeans(
+            n_clusters=k,
+            random_state=RANDOM_STATE,
+            n_init=N_INIT
+        )
+
+        labels = model.fit_predict(df_rel)
+
+        inertia = model.inertia_
+
+        silhouette = silhouette_score(
+            df_rel,
+            labels
+        )
+
+        hasil.append({
+            "K": k,
+            "Inertia": inertia,
+            "Silhouette": silhouette
+        })
+
+        print(
+            f"K={k} | "
+            f"Inertia={inertia:.4f} | "
+            f"Silhouette={silhouette:.4f}"
+        )
+
+    df_eval = pd.DataFrame(hasil)
+
+    df_eval.to_csv(
+        DATA_DIR / "evaluasi_semua_cluster.csv",
+        index=False
+    )
+
+    fig, axes = plt.subplots(
+        1, 2, figsize=(13, 5)
+    )
+
+    axes[0].plot(
+        df_eval["K"],
+        df_eval["Inertia"],
+        marker="o"
+    )
+
+    axes[0].set_title("Metode Elbow")
+    axes[0].set_xlabel("Jumlah Cluster (K)")
+    axes[0].set_ylabel("Inertia")
+    axes[0].set_xticks(range(2, 11))
+    axes[0].grid(True)
+
+    axes[1].plot(
+        df_eval["K"],
+        df_eval["Silhouette"],
+        marker="o"
+    )
+
+    axes[1].set_title("Silhouette Score")
+    axes[1].set_xlabel("Jumlah Cluster (K)")
+    axes[1].set_ylabel("Silhouette")
+    axes[1].set_xticks(range(2, 11))
+    axes[1].grid(True)
+
+    plt.tight_layout()
+
+    plt.savefig(
+        DATA_DIR / "grafik_elbow_silhouette.png",
+        dpi=200,
+        bbox_inches="tight"
+    )
+
+    plt.show()
+    plt.close(fig)
+
+    return df_eval
+
+
+# ================================================================
+# 8. PENGUJIAN KESTABILAN CLUSTER
+# ================================================================
+
+def uji_stabilitas(
+    df_rel,
+    k,
+    jumlah_uji=JUMLAH_UJI_STABILITAS
 ):
-    print(
-        f"K={k} | "
-        f"Inertia={inertia:.2f} | "
-        f"Silhouette Score={silhouette:.4f}"
-    )
 
-# Grafik Elbow
-plt.figure(figsize=(8, 5))
-plt.plot(k_values, inertia_values, marker="o")
-plt.title("Elbow Method")
-plt.xlabel("Jumlah Cluster (K)")
-plt.ylabel("Inertia")
-plt.xticks(list(k_values))
-plt.grid()
-plt.show()
-
-# Grafik Silhouette
-plt.figure(figsize=(8, 5))
-plt.plot(k_values, silhouette_values, marker="o")
-plt.title("Silhouette Score")
-plt.xlabel("Jumlah Cluster (K)")
-plt.ylabel("Silhouette Score")
-plt.xticks(list(k_values))
-plt.grid()
-plt.show()
-
-# Memeriksa struktur tabel mahasiswa_aktif
-conn = sqlite3.connect(
-    f"file:{DB_PATH.as_posix()}?mode=ro",
-    uri=True
-)
-
-print("\nSTRUKTUR TABEL MAHASISWA AKTIF:")
-print(pd.read_sql_query(
-    "PRAGMA table_info(mahasiswa_aktif)",
-    conn
-))
-
-print("\n5 DATA MAHASISWA AKTIF:")
-print(pd.read_sql_query(
-    "SELECT * FROM mahasiswa_aktif LIMIT 5",
-    conn
-))
-
-print("\nJUMLAH DATA MAHASISWA AKTIF:")
-print(pd.read_sql_query(
-    "SELECT COUNT(*) AS jumlah FROM mahasiswa_aktif",
-    conn
-))
-
-conn.close()
-
-conn = sqlite3.connect(
-    f"file:{DB_PATH.as_posix()}?mode=ro",
-    uri=True
-)
-
-query_cek = """
-SELECT
-    (SELECT COUNT(*) FROM mahasiswa) AS total_mahasiswa,
-    (SELECT COUNT(*) FROM mahasiswa_aktif) AS total_aktif,
-    (
-        SELECT COUNT(*)
-        FROM mahasiswa m
-        JOIN mahasiswa_aktif ma
-        ON m.id_mahasiswa = ma.id_mahasiswa
-    ) AS id_cocok
-"""
-
-print("\nPEMERIKSAAN KECOCOKAN ID:")
-print(pd.read_sql_query(query_cek, conn))
-
-print("\nCONTOH ID PADA TABEL MAHASISWA:")
-print(pd.read_sql_query(
-    "SELECT id_mahasiswa FROM mahasiswa LIMIT 5",
-    conn
-))
-
-conn.close()
-# Mengambil profil kompetensi mahasiswa aktif
-conn = sqlite3.connect(
-    f"file:{DB_PATH.as_posix()}?mode=ro",
-    uri=True
-)
-
-query_aktif = """
-SELECT
-    p.id_mahasiswa,
-    p.nama_rumpun,
-    p.rata_nilai
-FROM v_profil_rumpun_sem1_4 p
-INNER JOIN mahasiswa_aktif ma
-    ON p.id_mahasiswa = ma.id_mahasiswa
-ORDER BY p.id_mahasiswa, p.nama_rumpun
-"""
-
-df_aktif = pd.read_sql_query(query_aktif, conn)
-conn.close()
-
-# Mengubah data menjadi satu baris per mahasiswa
-df_profil_aktif = df_aktif.pivot(
-    index="id_mahasiswa",
-    columns="nama_rumpun",
-    values="rata_nilai"
-).reset_index()
-
-print("\nPROFIL MAHASISWA AKTIF:")
-print("Ukuran data:", df_profil_aktif.shape)
-print(df_profil_aktif.head())
-
-print("\nDATA KOSONG:")
-print(df_profil_aktif.isnull().sum())
-
-# Standardisasi data mahasiswa aktif
-X_aktif = df_profil_aktif.drop(columns=["id_mahasiswa"])
-
-scaler_aktif = StandardScaler()
-X_aktif_scaled = scaler_aktif.fit_transform(X_aktif)
-
-print("\nUKURAN DATA SETELAH STANDARDISASI:")
-print(X_aktif_scaled.shape)
-
-# Evaluasi jumlah cluster
-print("\nEVALUASI JUMLAH CLUSTER MAHASISWA AKTIF")
-
-for k in range(2, 11):
-    model = KMeans(
+    model_referensi = KMeans(
         n_clusters=k,
-        random_state=42,
-        n_init=10
+        random_state=RANDOM_STATE,
+        n_init=N_INIT
     )
 
-    labels = model.fit_predict(X_aktif_scaled)
+    label_referensi = model_referensi.fit_predict(df_rel)
 
-    score = silhouette_score(X_aktif_scaled, labels)
+    nilai_ari = []
+
+    ukuran_sampel = max(
+        k + 1,
+        int(np.ceil(0.8 * len(df_rel)))
+    )
+
+    for seed in range(jumlah_uji):
+
+        sampel = df_rel.sample(
+            n=ukuran_sampel,
+            replace=False,
+            random_state=seed
+        )
+
+        model_uji = KMeans(
+            n_clusters=k,
+            random_state=RANDOM_STATE,
+            n_init=N_INIT
+        )
+
+        model_uji.fit(sampel)
+
+        label_ref_sampel = pd.Series(
+            label_referensi,
+            index=df_rel.index
+        ).loc[sampel.index]
+
+        label_uji_sampel = model_uji.predict(sampel)
+
+        ari = adjusted_rand_score(
+            label_ref_sampel,
+            label_uji_sampel
+        )
+
+        nilai_ari.append(ari)
+
+    return (
+        float(np.mean(nilai_ari)),
+        float(np.min(nilai_ari)),
+        float(np.max(nilai_ari))
+    )
+
+
+# ================================================================
+# 9. PERBANDINGAN K=3, K=5, DAN K=8
+# ================================================================
+
+def perbandingan_k(
+    df_rel,
+    df_peminatan,
+    daftar_k=K_DIBANDINGKAN
+):
+
+    print("\n" + "=" * 70)
+    print("PERBANDINGAN K=3, K=5, DAN K=8")
+    print("=" * 70)
+
+    label_aktual = (
+        df_peminatan
+        .dropna(subset=["peminatan"])
+        .drop_duplicates(subset=["id_mahasiswa"])
+        .set_index("id_mahasiswa")["peminatan"]
+        .reindex(df_rel.index)
+    )
+
+    hasil = []
+
+    for k in daftar_k:
+
+        model = KMeans(
+            n_clusters=k,
+            random_state=RANDOM_STATE,
+            n_init=N_INIT
+        )
+
+        labels = model.fit_predict(df_rel)
+
+        silhouette = silhouette_score(
+            df_rel,
+            labels
+        )
+
+        ari_stabil, ari_min, ari_max = uji_stabilitas(
+            df_rel,
+            k
+        )
+
+        valid = label_aktual.notna()
+
+        if valid.sum() > 0:
+
+            ari_peminatan = adjusted_rand_score(
+                labels[valid.to_numpy()],
+                label_aktual.loc[valid].astype(str)
+            )
+
+            nmi_peminatan = normalized_mutual_info_score(
+                labels[valid.to_numpy()],
+                label_aktual.loc[valid].astype(str)
+            )
+
+        else:
+            ari_peminatan = np.nan
+            nmi_peminatan = np.nan
+
+        ukuran = (
+            pd.Series(labels)
+            .value_counts()
+            .sort_index()
+            .to_dict()
+        )
+
+        hasil.append({
+            "K": k,
+            "Silhouette": silhouette,
+            "Stabilitas_ARI_Rata_rata": ari_stabil,
+            "Stabilitas_ARI_Min": ari_min,
+            "Stabilitas_ARI_Max": ari_max,
+            "ARI_Peminatan": ari_peminatan,
+            "NMI_Peminatan": nmi_peminatan,
+            "Ukuran_cluster": str(ukuran)
+        })
+
+        print(f"\nHASIL CLUSTERING K={k}")
+
+        print("\nJumlah mahasiswa:")
+        print(pd.Series(labels).value_counts().sort_index())
+
+        print("\nSilhouette:", round(silhouette, 4))
+        print("Stabilitas ARI:", round(ari_stabil, 4))
+
+        print(
+            "ARI peminatan:",
+            round(ari_peminatan, 4)
+            if pd.notna(ari_peminatan)
+            else "Tidak tersedia"
+        )
+
+        print(
+            "NMI peminatan:",
+            round(nmi_peminatan, 4)
+            if pd.notna(nmi_peminatan)
+            else "Tidak tersedia"
+        )
+
+    df_perbandingan = pd.DataFrame(hasil)
+
+    df_perbandingan.to_csv(
+        DATA_DIR / "perbandingan_k3_k5_k8.csv",
+        index=False
+    )
+
+    print("\nRINGKASAN PERBANDINGAN:")
+    print(df_perbandingan.to_string(index=False))
+
+    return df_perbandingan
+
+
+# ================================================================
+# 10. CLUSTERING FINAL
+# ================================================================
+
+def clustering_final(
+    df_rel,
+    df_aktif_profil,
+    df_peminatan
+):
+
+    print("\n" + "=" * 70)
+    print(f"CLUSTERING FINAL - K={K_FINAL}")
+    print("=" * 70)
+
+    model = KMeans(
+        n_clusters=K_FINAL,
+        random_state=RANDOM_STATE,
+        n_init=N_INIT
+    )
+
+    labels = model.fit_predict(df_rel)
+
+    df_hasil = df_aktif_profil[RUMPUN].copy()
+    df_hasil = df_hasil.add_prefix("nilai_")
+
+    df_hasil = df_hasil.join(
+        df_rel.add_prefix("relatif_")
+    )
+
+    df_hasil["cluster"] = labels
+
+    profil_rel = df_rel.copy()
+    profil_rel["cluster"] = labels
+
+    profil_rel = profil_rel.groupby("cluster")[RUMPUN].mean()
+
+    profil_asli = df_aktif_profil.copy()
+    profil_asli["cluster"] = labels
+
+    profil_asli = profil_asli.groupby("cluster")[RUMPUN].mean()
+
+    print("\nJUMLAH MAHASISWA SETIAP CLUSTER:")
+    print(pd.Series(labels).value_counts().sort_index())
+
+    print("\nRATA-RATA PROFIL RELATIF:")
+    print(profil_rel.round(3))
+
+    print("\nRATA-RATA NILAI ASLI:")
+    print(profil_asli.round(2))
+
+    # ------------------------------------------------------------
+    # INTERPRETASI CLUSTER
+    # ------------------------------------------------------------
+
+    interpretasi = []
+
+    for cluster in profil_rel.index:
+
+        dominan = profil_rel.loc[cluster].idxmax()
+        terendah = profil_rel.loc[cluster].idxmin()
+
+        if dominan == "Kecerdasan dan Visualisasi":
+            indikasi = "KCV (indikasi kompetensi)"
+
+        elif dominan == "Jaringan":
+            indikasi = "KBJ (indikasi kompetensi)"
+
+        elif dominan == "Rekayasa Perangkat Lunak":
+            indikasi = "RPL (indikasi kompetensi)"
+
+        else:
+            indikasi = "Belum ada pemetaan langsung"
+
+        interpretasi.append({
+            "cluster": cluster,
+            "nama_cluster": f"Kecenderungan {dominan}",
+            "rumpun_dominan": dominan,
+            "rumpun_terendah": terendah,
+            "indikasi_peminatan": indikasi
+        })
+
+    df_interpretasi = pd.DataFrame(interpretasi)
+
+    df_hasil = df_hasil.join(
+        df_interpretasi.set_index("cluster"),
+        on="cluster"
+    )
+
+    print("\nINTERPRETASI KARAKTERISTIK CLUSTER:")
+
+    for _, row in df_interpretasi.iterrows():
+
+        print(
+            f"Cluster {row['cluster']}: "
+            f"{row['nama_cluster']} | "
+            f"Indikasi: {row['indikasi_peminatan']}"
+        )
+
+    # ------------------------------------------------------------
+    # EVALUASI PEMINATAN AKTUAL
+    # ------------------------------------------------------------
+
+    print("\n" + "=" * 70)
+    print("EVALUASI KESESUAIAN DENGAN PEMINATAN AKTUAL")
+    print("=" * 70)
+
+    label_aktual = (
+        df_peminatan
+        .dropna(subset=["peminatan"])
+        .drop_duplicates(subset=["id_mahasiswa"])
+        .set_index("id_mahasiswa")["peminatan"]
+        .reindex(df_rel.index)
+    )
+
+    df_eval = pd.DataFrame({
+        "cluster": labels,
+        "peminatan_aktual": label_aktual
+    }, index=df_rel.index)
+
+    df_eval = df_eval.dropna(
+        subset=["peminatan_aktual"]
+    )
+
+    if df_eval.empty:
+
+        print("Tidak ada peminatan aktual untuk dievaluasi.")
+
+        tabel_silang = pd.DataFrame()
+        ari = np.nan
+        nmi = np.nan
+
+    else:
+
+        df_eval["peminatan_aktual"] = (
+            df_eval["peminatan_aktual"].astype(str)
+        )
+
+        tabel_silang = pd.crosstab(
+            df_eval["cluster"],
+            df_eval["peminatan_aktual"]
+        ).reindex(
+            columns=["KCV", "KBJ", "RPL"],
+            fill_value=0
+        )
+
+        ari = adjusted_rand_score(
+            df_eval["cluster"],
+            df_eval["peminatan_aktual"]
+        )
+
+        nmi = normalized_mutual_info_score(
+            df_eval["cluster"],
+            df_eval["peminatan_aktual"]
+        )
+
+        print(
+            "Jumlah mahasiswa yang dievaluasi:",
+            len(df_eval)
+        )
+
+        print("\nTABEL SILANG CLUSTER DAN PEMINATAN:")
+        print(tabel_silang)
+
+        print("\nAdjusted Rand Index:", round(ari, 4))
+        print(
+            "Normalized Mutual Information:",
+            round(nmi, 4)
+        )
+
+        dominan_peminatan = tabel_silang.idxmax(axis=1)
+        jumlah_dominan = tabel_silang.max(axis=1)
+
+        ringkasan_silang = pd.DataFrame({
+            "peminatan_aktual_terbanyak": dominan_peminatan,
+            "jumlah": jumlah_dominan
+        })
+
+        print("\nPEMINATAN TERBANYAK SETIAP CLUSTER:")
+        print(ringkasan_silang)
+
+        ringkasan_silang.to_csv(
+            DATA_DIR / "peminatan_terbanyak_per_cluster.csv",
+            index_label="cluster"
+        )
+
+    # ------------------------------------------------------------
+    # MENYIMPAN HASIL
+    # ------------------------------------------------------------
+
+    df_hasil.to_csv(
+        DATA_DIR / "hasil_clustering_mahasiswa_aktif.csv",
+        index_label="id_mahasiswa"
+    )
+
+    profil_rel.to_csv(
+        DATA_DIR / "profil_rata_rata_cluster.csv"
+    )
+
+    profil_asli.to_csv(
+        DATA_DIR / "profil_nilai_asli_cluster.csv"
+    )
+
+    df_interpretasi.to_csv(
+        DATA_DIR / "interpretasi_cluster.csv",
+        index=False
+    )
+
+    tabel_silang.to_csv(
+        DATA_DIR / "tabel_cluster_dan_peminatan.csv"
+    )
+
+    pd.DataFrame([{
+        "K": K_FINAL,
+        "jumlah_mahasiswa_dengan_peminatan": len(df_eval),
+        "ARI": ari,
+        "NMI": nmi
+    }]).to_csv(
+        DATA_DIR / "evaluasi_kesesuaian_peminatan.csv",
+        index=False
+    )
+
+    # ------------------------------------------------------------
+    # GRAFIK PROFIL RATA-RATA CLUSTER
+    # ------------------------------------------------------------
+
+    ax = profil_rel.T.plot(
+        kind="bar",
+        figsize=(13, 6)
+    )
+
+    ax.set_title(
+        f"Profil Kompetensi Relatif per Cluster (K={K_FINAL})"
+    )
+
+    ax.set_xlabel("Rumpun Kompetensi")
+    ax.set_ylabel("Rata-rata Skor Relatif")
+
+    ax.tick_params(axis="x", rotation=25)
+    ax.legend(title="Cluster")
+    ax.grid(axis="y", alpha=0.3)
+
+    plt.tight_layout()
+
+    plt.savefig(
+        DATA_DIR / "grafik_profil_cluster.png",
+        dpi=200,
+        bbox_inches="tight"
+    )
+
+    plt.show()
+    plt.close()
+
+    return df_hasil
+
+
+# ================================================================
+# 11. PROGRAM UTAMA
+# ================================================================
+
+def main():
+
+    print("=" * 70)
+    print("PEMETAAN PROFIL KOMPETENSI DAN MINAT BAKAT MAHASISWA")
+    print("=" * 70)
+
+    # Membaca database
+    df_profil, df_aktif, df_peminatan = baca_database()
+
+    # Persiapan data
+    df_aktif_profil = persiapan_data(
+        df_profil,
+        df_aktif
+    )
+
+    # Modul A
+    df_zscore = modul_a(df_aktif_profil)
+
+    tampilkan_radar(df_aktif_profil)
+
+    # Modul B
+    df_rel = bentuk_profil_relatif(df_zscore)
+
+    evaluasi_jumlah_cluster(df_rel)
+
+    perbandingan_k(
+        df_rel,
+        df_peminatan
+    )
+
+    df_hasil = clustering_final(
+        df_rel,
+        df_aktif_profil,
+        df_peminatan
+    )
+
+    # Ringkasan hasil
+    print("\n" + "=" * 70)
+    print("LIMA DATA HASIL CLUSTERING")
+    print("=" * 70)
+
+    kolom_tampil = [
+        "cluster",
+        "nama_cluster",
+        "rumpun_dominan",
+        "indikasi_peminatan"
+    ]
 
     print(
-        f"K={k} | "
-        f"Inertia={model.inertia_:.2f} | "
-        f"Silhouette Score={score:.4f}"
+        df_hasil[kolom_tampil]
+        .head()
+        .to_string()
     )
 
-    # K-Means final dengan 2 cluster
-kmeans_final = KMeans(
-    n_clusters=2,
-    random_state=42,
-    n_init=10
-)
+    print("\n" + "=" * 70)
+    print("SELURUH PROSES SELESAI")
+    print("=" * 70)
 
-df_profil_aktif["cluster"] = kmeans_final.fit_predict(
-    X_aktif_scaled
-)
+    print("Folder hasil:", DATA_DIR)
 
-# Menghitung jumlah mahasiswa setiap cluster
-print("\nJUMLAH MAHASISWA SETIAP CLUSTER:")
-print(df_profil_aktif["cluster"].value_counts().sort_index())
+    print(
+        "\nCATATAN: Hasil ini masih berdasarkan database dummy. "
+        "Validasi kembali menggunakan database asli."
+    )
 
-# Menghitung rata-rata nilai setiap cluster
-print("\nKARAKTERISTIK SETIAP CLUSTER:")
-print(
-    df_profil_aktif.groupby("cluster")[X_aktif.columns]
-    .mean()
-    .round(2)
-)
+    print(
+        f"\nJumlah cluster final yang digunakan: {K_FINAL}"
+    )
 
-# Menampilkan 10 hasil clustering pertama
-print("\nHASIL CLUSTERING MAHASISWA:")
-print(df_profil_aktif.head(10))
+    print(
+        "Cluster merupakan kelompok berdasarkan kemiripan "
+        "kompetensi, bukan label peminatan resmi."
+    )
 
 
-import matplotlib.pyplot as plt
+# ================================================================
+# 12. EKSEKUSI PROGRAM
+# ================================================================
 
-# Menghitung rata-rata nilai setiap rumpun berdasarkan cluster
-rata_cluster = (
-    df_profil_aktif.groupby("cluster")[X_aktif.columns]
-    .mean()
-    .round(2)
-)
+if __name__ == "__main__":
 
-# Membuat visualisasi
-rata_cluster.T.plot(
-    kind="bar",
-    figsize=(12, 6),
-    width=0.8
-)
+    try:
+        main()
 
-plt.title("Perbandingan Rata-rata Nilai Kompetensi Berdasarkan Cluster")
-plt.xlabel("Rumpun Kompetensi")
-plt.ylabel("Rata-rata Nilai")
-plt.xticks(rotation=20, ha="right")
-plt.legend(title="Cluster")
-plt.ylim(0, 100)
-plt.grid(axis="y", linestyle="--", alpha=0.4)
-plt.tight_layout()
+    except Exception as error:
 
-plt.show()
+        print("\nTERJADI KESALAHAN:")
+        print(error)
 
-
-from pathlib import Path
-
-# Membuat folder data jika belum tersedia
-folder_data = Path("data")
-folder_data.mkdir(exist_ok=True)
-
-# Menyimpan hasil clustering mahasiswa
-file_output = folder_data / "hasil_clustering_mahasiswa_aktif.csv"
-
-df_profil_aktif.to_csv(file_output, index=False)
-
-print("\nHASIL CLUSTERING BERHASIL DISIMPAN")
-print(f"Lokasi file: {file_output.resolve()}")
+        raise
